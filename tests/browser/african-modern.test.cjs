@@ -23,10 +23,12 @@ test('the approved campaign has independent drawing and model layers, real artwo
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`overflow at ${viewport}`);
    const h=await page.locator('h1').boundingBox();assert.ok(h.x>=0&&h.x+h.width<=width+1,`headline at ${viewport}`);
    const hero=await page.locator('.modern-hero').boundingBox();assert.ok(hero.y<120,'intro sits directly below navigation');
-   assert.ok(hero.y+hero.height<=height,`hero fits the first viewport at ${viewport}`);
+   const scene=await page.locator('.campaign-scene').boundingBox();
+   assert.ok(scene.y+scene.height<=height,`campaign artwork keeps its viewport-sized composition at ${viewport}`);
    for(const selector of ['.campaign-intro .modern-button','.campaign-controls']){
     const control=await page.locator(selector).boundingBox();
-    assert.ok(control.y>=hero.y&&control.y+control.height<=height,`primary controls visible at ${viewport}`);
+    assert.ok(control.y>=hero.y&&control.y+control.height<=hero.y+hero.height,`primary controls remain inside the campaign at ${viewport}`);
+    if(selector==='.campaign-controls'&&width<=760)assert.ok(control.y>=scene.y+scene.height,`pose controls clear the photo at ${viewport}`);
    }
    assert.equal(await page.locator('.campaign-intro .modern-button').evaluate(el=>{const b=el.getBoundingClientRect();return el.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2));}),true,`shop action unobscured at ${viewport}`);
   }

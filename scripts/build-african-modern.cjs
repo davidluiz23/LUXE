@@ -7,14 +7,14 @@ const esbuild=require('esbuild');
 const root=path.resolve(__dirname,'..'), frontend=path.join(root,'Frontend');
 const source=name=>fs.readFileSync(path.join(__dirname,'african-modern',name),'utf8').trim();
 const icons=html=>html.replace(/@@([a-z0-9-]+)@@/g,(_,name)=>{
-  const icon=name==='arrow-left-linear'||name==='arrow-right-linear'?'arrow-right-up-linear':name;
+  const icon=name;
   return fs.readFileSync(path.join(frontend,'assets/icons',icon+'.svg'),'utf8').replace('<svg ','<svg class="nav-svg-icon" aria-hidden="true" focusable="false" ');
 });
 const trace=JSON.parse(source('portrait-paths.json'));
 // Use the existing artwork's silhouette as flat clay ink, with no baked-in
 // glossy highlights. The same traced paths still animate its reveal.
 const portrait='<svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><filter id="portraitInk" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="1.1" result="inkShape"/><feFlood flood-color="#a65b45"/><feComposite in2="inkShape" operator="in"/></filter><mask id="portraitReveal" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><g fill="none" stroke="white" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">'+trace.paths.map(p=>'<path data-portrait-stroke d="'+p.d+'" />').join('')+'</g></mask></defs><image href="assets/african-modern/red-portrait.webp" width="512" height="512" filter="url(#portraitInk)" mask="url(#portraitReveal)" /></svg>';
-const header=icons(source('header.html')),footer=source('footer.html');
+const header=icons(source('header.html')),footer=icons(source('footer.html'));
 const home=icons(source('home.html').replace('@@portrait@@',portrait));
 const homeOnly=process.argv.includes('--home-only');
 const designs=JSON.parse(fs.readFileSync(path.join(frontend,'data/collection-designs.json'),'utf8'));
@@ -26,7 +26,7 @@ for(const name of fs.readdirSync(frontend).filter(n=>n.endsWith('.html')&&n!=='a
   html=html.replace(/\s*<!-- culture-background:start -->[\s\S]*?<!-- culture-background:end -->/g,'');
   html=html.replace(/<header\b[\s\S]*?<\/header>(?:\s*<noscript>[\s\S]*?<\/noscript>)?/,header);
   if(name==='index.html')html=html.replace(/<main id="mainContent"[^>]*>[\s\S]*?<\/main>/,home);
-  if(name==='about.html')html=html.replace(/<main id="mainContent"[^>]*>[\s\S]*?<\/main>/,source('about.html'));
+  if(name==='about.html')html=html.replace(/<main id="mainContent"[^>]*>[\s\S]*?<\/main>/,icons(source('about.html')));
   if(['shop.html','men.html','women.html'].includes(name)){
     html=html.replace(/<!-- collection-designs:start -->[\s\S]*?<!-- collection-designs:end -->/g,'');
     html=html.replace(/(<div class="modern-catalog-grid" id="(?:productGrid|menProductGrid|womenProductGrid)">)\s*(<\/div>)/,'$1<!-- collection-designs:start -->'+designCards+'<!-- collection-designs:end -->$2');
@@ -41,6 +41,7 @@ for(const name of fs.readdirSync(frontend).filter(n=>n.endsWith('.html')&&n!=='a
   html=html.replace(/(<script\b[^>]*src="js\/products\.js[^" ]*"[^>]*>)/,'<script src="js/collection-designs.js"></script>\n    <script src="js/catalog-ui.js"></script>\n    $1');
   if(name==='index.html')html=html.replace(/<title>[\s\S]*?<\/title>/,'<title>ALKEBULAN | African expression.</title>');
   html=html.replace(/(?:\n[ \t]*){3,}/g,'\n\n').replace(/[\t ]+\r?$/gm,'');
+  html=icons(html.replace(/(?:↗|&#8599;|&#x2197;)/gi,'@@arrow-right-up-linear@@').replace(/(?:↑|&#8593;|&#x2191;)/gi,'@@arrow-up-linear@@'));
   fs.writeFileSync(file,html);
 }
 const outdir=path.join(frontend,'js/african-modern');

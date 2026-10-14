@@ -58,7 +58,7 @@
       <div class="modern-piece-media">
         <a class="modern-piece-image" href="${href}" aria-label="View ${name}">
           <img ${window.LuxeMedia.attributes(product.image, { preset: 'card', alt: product.name, priority: index === 0 })}>
-          <span class="modern-piece-arrow" aria-hidden="true">&#8599;</span>
+          <span class="modern-piece-arrow" aria-hidden="true">${window.LuxeIcons.svg('arrowUpRight','luxe-svg-icon')}</span>
         </a>
         <span class="modern-piece-loading" aria-hidden="true">${window.LuxeIcons.loader()}</span>
         ${published ? `<button class="modern-piece-save" type="button" data-save-piece data-id="${id}" aria-label="Save ${name} to wishlist" aria-pressed="false">${window.LuxeIcons.svg('heart')}</button>` : ''}

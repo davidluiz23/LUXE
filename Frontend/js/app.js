@@ -143,7 +143,7 @@ document.addEventListener('DOMContentLoaded', async function() {
             const action = document.createElement('a');
             action.className = 'editorial-link';
             action.href = unavailable ? 'index.html#collection' : 'contact.html';
-            action.textContent = unavailable ? 'Try again ↗' : 'Get in touch ↗';
+            action.textContent = unavailable ? 'Try again' : 'Get in touch';
             if (unavailable) action.addEventListener('click', event => {
                 event.preventDefault();
                 window.location.reload();

@@ -113,7 +113,7 @@ function sdkMock() {
   window.supabase={createClient:()=>client};
 }
 
-async function startFixture() {
+async function startFixture({browserType = chromium} = {}) {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const base = 'http://127.0.0.1:' + server.address().port;
   const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || [
@@ -121,9 +121,9 @@ async function startFixture() {
     'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
   ].find(file => fs.existsSync(file));
   // Headless Chromium normally hides the scrollbars these layout checks need to see.
-  const browser = await chromium.launch({ executablePath, headless: true, ignoreDefaultArgs: ['--hide-scrollbars'] });
-  async function openPage(name, {width = 390, height = 900, state = {}, saved = {}, reducedMotion = 'reduce', javaScriptEnabled = true, localFile = false} = {}) {
-    const context = await browser.newContext({ viewport: {width, height}, serviceWorkers: 'block', reducedMotion, javaScriptEnabled });
+  const browser = await browserType.launch({ ...(browserType === chromium ? {executablePath, ignoreDefaultArgs: ['--hide-scrollbars']} : {}), headless: true });
+  async function openPage(name, {width = 390, height = 900, state = {}, saved = {}, reducedMotion = 'reduce', javaScriptEnabled = true, localFile = false, isMobile = false, hasTouch = false} = {}) {
+    const context = await browser.newContext({ viewport: {width, height}, serviceWorkers: 'block', reducedMotion, javaScriptEnabled, isMobile, hasTouch });
     await context.addInitScript(({products, state, saved}) => {
       window.__fixture = products;
       Object.assign(window, state);

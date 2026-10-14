@@ -68,6 +68,7 @@ html.alkebulan-site body.african-modern-site:not(.page-admin) {
 html.alkebulan-site body.african-modern-site:not(.page-admin) :is(h1,h2,h3,h4,h5) { color: inherit; font-family: var(--font-display); font-weight: 400; letter-spacing: -.035em; text-transform: none; text-wrap: balance; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) :is(button,input,select,textarea) { font-family: var(--font-body); }
 html.alkebulan-site body.african-modern-site:not(.page-admin) main { margin-top: 0; }
+html.alkebulan-site body.african-modern-site:not(.page-admin) #mainContent > :first-child { margin-top:0; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) :is(.skip-link,.skip-to-content) { position:fixed; z-index:3000; top:8px; left:24px; padding:12px 18px; border-radius:8px; background:var(--modern-ink); color:var(--modern-paper); transform:translateY(-160%); }
 html.alkebulan-site body.african-modern-site:not(.page-admin) :is(.skip-link,.skip-to-content):focus { transform:translateY(0); }
 html.alkebulan-site body.african-modern-site:not(.page-admin) #navbar .brand-wordmark { display:inline-block !important; }
@@ -435,7 +436,7 @@ html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-footer-bot
   html.alkebulan-site body.african-modern-site:not(.page-admin) .brand-mark { width: 23px; height: 23px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .logo a { gap: 7px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-icons { gap: 0; }
-  html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-icons :is(a,button) { width: 40px; min-width: 40px; flex-basis: 40px; }
+  html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-icons :is(a,button) { width: 44px; min-width: 44px; flex-basis: 44px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-icons :is(.notification-icon,.user-icon) { display: none; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-svg-icon { width: 21px; height: 21px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .mobile-menu ul a { min-height: 49px; font-size: 32px; }
@@ -529,7 +530,7 @@ html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-footer-bot
   html.alkebulan-site body.african-modern-site:not(.page-admin) #navbar.luxury-navbar.scrolled { inset-inline: 10px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) #navbar .nav-container { padding-left: 12px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .brand-mark { width: 20px; height: 20px; }
-  html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-icons :is(a,button) { width: 38px; min-width: 38px; flex-basis: 38px; }
+  html.alkebulan-site body.african-modern-site:not(.page-admin) .nav-icons :is(a,button) { width: 44px; min-width: 44px; flex-basis: 44px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .poster-catalog-heading h1 { font-size: 32px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .culture-story-heading h1 { font-size: 64px; }
   html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-footer-top > p { font-size:22px; }
@@ -556,3 +557,14 @@ html.alkebulan-site body.african-modern-site:not(.page-admin) .login-actions { d
 html.alkebulan-site body.african-modern-site:not(.page-admin) .auth-form input[type=checkbox] { appearance:auto; width:18px; height:18px; min-height:18px; padding:0; border-radius:3px; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .auth-form-wrapper .checkbox-label { gap:10px; align-items:center; }
 @media(max-width:900px){html.alkebulan-site body.african-modern-site:not(.page-admin) :is(.product-grid,.wishlist-grid){grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+/* Small visible icons, comfortable touch targets. */
+html.alkebulan-site body.african-modern-site:not(.page-admin) :is(.modern-button,.modern-text-link,.modern-footer-contact,.modern-footer-bottom a) .nav-svg-icon { width:18px; height:18px; flex-shrink:0; }
+@media(max-width:760px) {
+  html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-footer :is(nav a,.modern-footer-note a,.modern-footer-bottom a) { min-height:44px; }
+}
+@media(max-width:359px) {
+  html.alkebulan-site body.african-modern-site:not(.page-admin) #navbar .nav-container { padding-inline:12px; gap:8px; }
+  html.alkebulan-site body.african-modern-site:not(.page-admin) #navbar .brand-wordmark { font-size:12px; letter-spacing:.08em; }
+  html.alkebulan-site body.african-modern-site:not(.page-admin) #navbar .logo a { gap:7px; }
+}

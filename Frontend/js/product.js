@@ -297,7 +297,7 @@ function renderProductDetails(product, { pending = false } = {}) {
                     ${published ? `<div class="meta-item"><i class="fas fa-tag" aria-hidden="true"></i> SKU: ${window.LuxeBrand?.skuPrefix || 'ALK'}-${String(product.id).padStart(4, '0')}</div>` : ''}
                     <div class="meta-item"><i class="fas fa-box" aria-hidden="true"></i><a href="shipping.html">Shipping &amp; delivery details</a></div>
                     <div class="meta-item"><i class="fas fa-undo" aria-hidden="true"></i><a href="returns.html">Returns &amp; exchanges</a></div>
-                    <div class="meta-item"><a href="contact.html">Need help choosing your size? Talk to us ↗</a></div>
+                    <div class="meta-item"><a href="contact.html">Need help choosing your size? Talk to us ${window.LuxeIcons.svg('arrowUpRight')}</a></div>
                 </div>
             </div>
         </div>
@@ -308,7 +308,7 @@ function renderProductDetails(product, { pending = false } = {}) {
                 <img id="fullResolutionImage" alt="${escapeProductHtml(product.name)} full-resolution view" decoding="async">
                 <div class="product-image-viewer-meta">
                     <span>${escapeProductHtml(product.name)}</span>
-                    <a id="fullResolutionLink" href="${window.LuxeMedia.escapeAttribute(primaryImage)}" target="_blank" rel="noopener">Open image <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    <a id="fullResolutionLink" href="${window.LuxeMedia.escapeAttribute(primaryImage)}" target="_blank" rel="noopener">Open image ${window.LuxeIcons.svg('arrowUpRight','luxe-svg-icon')}</a>
                 </div>
             </div>
         </div>
@@ -401,7 +401,7 @@ function renderProductDetails(product, { pending = false } = {}) {
         button.disabled = true;
         try {
             if (await window.addToCartHandler(product.id)) {
-                button.innerHTML = 'Added to cart <span aria-hidden="true">✓</span>';
+                button.innerHTML = 'Added to cart '+window.LuxeIcons.svg('check');
                 setTimeout(() => { if (button.isConnected) button.innerHTML = '<i class="fas fa-shopping-bag" aria-hidden="true"></i> Add to cart'; }, 1600);
             }
         } finally { button.disabled = false; }

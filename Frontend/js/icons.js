@@ -7,6 +7,7 @@
     close: '<path d="m6 6 12 12M6 18 18 6"/>',
     up: '<path d="M12 20V4m-7 7 7-7 7 7"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
+    arrowUpRight: '<path d="M7 17 17 7M7 7h10v10"/>',
     minus: '<path d="M5 12h14"/>',
     trash: '<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/>',
     user: '<path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/>',
