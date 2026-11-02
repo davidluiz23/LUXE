@@ -1,0 +1,1024 @@
+/* Lively-Alk: ivory daylight, woven indigo and reflective glass. */
+html.alkebulan-site body.lively-site:not(.page-admin) {
+  --lively-paper:#f3f1e8; --lively-ink:#20211d; --lively-muted:#5e6056;
+  --lively-navy:#172d36; --lively-gold:#b49a60;
+  --lively-glass:rgba(250,249,242,.78); --lively-glass-edge:rgba(255,255,255,.9);
+  --lively-ease:cubic-bezier(.22,1,.36,1);
+  --modern-paper:var(--lively-paper); --modern-ink:var(--lively-ink); --modern-muted:var(--lively-muted);
+  --modern-surface:#e8e7dd; --modern-selected:#dcded2; --modern-line:#d3d4c8;
+  --modern-red:var(--lively-navy); --modern-red-dark:var(--lively-navy);
+  --modern-radius-card:16px; --modern-radius-panel:20px; --modern-radius-media:20px;
+  background:var(--lively-paper); color:var(--lively-ink); padding-top:124px;
+  scrollbar-color:#a9ada0 var(--lively-paper); caret-color:var(--lively-navy);
+}
+html.alkebulan-site body.lively-site.page-index,
+html.alkebulan-site body.lively-site.page-404 { padding-top:0; }
+html:has(body.lively-site) { scroll-padding-top:120px; }
+html.alkebulan-site body.lively-site ::selection { background:#243b43; color:#fffdf4; }
+html.alkebulan-site body.lively-site :is(button,a) { -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+html.alkebulan-site body.lively-site :is(button,a):focus-visible { outline:2px solid #233d46 !important; outline-offset:5px; }
+html.alkebulan-site body.lively-site .nav-svg-icon { flex-shrink:0; width:20px; height:20px; }
+
+/* SVG Icon & Product Card Arrow Badge Constraints */
+.luxe-svg-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  flex-shrink: 0;
+}
+.modern-piece-image {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--modern-surface, #e8e7dd);
+  border-radius: calc(var(--modern-radius-card, 16px) - var(--modern-card-inset, 8px));
+}
+.modern-piece-image img,
+.modern-shop-piece .modern-piece-image img,
+.lively-products .modern-piece-image img {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  display: block !important;
+  clip-path: none !important;
+  -webkit-clip-path: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  transform: none;
+  transition: transform 0.4s var(--lively-ease, ease);
+}
+.modern-piece:hover .modern-piece-image img {
+  transform: scale(1.04);
+}
+.modern-piece-arrow {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  background: var(--modern-paper, #f3f1e8);
+  border-radius: 50%;
+  color: var(--modern-ink, #20211d);
+  box-shadow: 0 4px 14px rgba(32, 33, 29, 0.12);
+  z-index: 2;
+  transition: transform 0.25s var(--lively-ease, ease), background 0.2s ease;
+}
+.modern-piece:hover .modern-piece-arrow {
+  transform: scale(1.08) translate(1px, -1px);
+}
+.modern-piece-arrow svg,
+.modern-piece-arrow .luxe-svg-icon,
+.modern-piece-arrow .nav-svg-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  max-width: 18px;
+  max-height: 18px;
+  stroke-width: 1.5;
+}
+
+/* A floating sheet of glass; the scene remains visible behind the navigation. */
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar.lively-navbar,
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar.lively-navbar.scrolled {
+  inset:20px 28px auto; height:84px; min-height:84px; border:0; border-radius:12px;
+  background:rgba(246,246,237,.74); backdrop-filter:blur(28px) saturate(160%);
+  -webkit-backdrop-filter:blur(28px) saturate(160%);
+  box-shadow:inset 0 1px 0 var(--lively-glass-edge),inset 0 0 0 1px rgba(255,255,255,.45),0 12px 36px rgba(34,42,30,.06),0 2px 8px rgba(34,42,30,.03);
+}
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-container { display:grid; grid-template-columns:1fr auto 1fr; padding:0 26px; gap:20px; align-items:center; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .logo { grid-column:2; grid-row:1; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .logo a { min-height:60px; display:inline-flex; align-items:center; text-decoration:none; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .brand-mark { display:block !important; width:34px; height:34px; object-fit:contain; margin-right:12px; flex-shrink:0; transition:transform .3s var(--lively-ease); }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .logo a:hover .brand-mark { transform:rotate(6deg) scale(1.08); }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .brand-wordmark { font:400 64px/.95 'Alkebulan Display','Instrument Serif',Georgia,serif; letter-spacing:-.04em; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-links { grid-column:1; grid-row:1; margin:0; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-links ul { gap:6px; display:flex; align-items:center; list-style:none; padding:0; margin:0; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-links a { padding:12px 14px; font-size:11.5px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--lively-ink); text-decoration:none; transition:opacity .2s ease; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-links a:hover { opacity:.7; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-icons { grid-column:3; grid-row:1; justify-self:end; border:0; margin:0; padding:0; gap:6px; display:flex; align-items:center; }
+html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-icons .hamburger { display:flex; }
+html.alkebulan-site body.lively-site:not(.page-admin) .mobile-menu { background:rgba(247,246,236,.98); backdrop-filter:blur(20px); }
+
+/* Native document scrolling, one bounded real-time canvas. */
+.lively-home { isolation:isolate; }
+.lively-hero { position:relative; min-height:780px; height:100svh; max-height:1100px; overflow:hidden; background:var(--lively-paper); }
+.lively-stage { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.lively-stage canvas { display:block; width:100%; height:100%; }
+.lively-static-product { position:absolute; inset:15% 20% 28%; display:grid; place-items:center; transition:opacity .25s ease; }
+.lively-static-product img { width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; }
+.lively-stage[data-renderer="ready"] .lively-static-product { opacity:0; }
+.lively-stage[data-renderer="fallback"] .lively-static-product { opacity:1; }
+
+/* Adinkra geometric symbol grid on left side */
+.lively-adinkra {
+  position:absolute; top:135px; left:48px; z-index:5;
+  display:grid; grid-template-columns:repeat(2, 34px); grid-template-rows:repeat(4, 34px);
+  gap:12px 14px; pointer-events:none; opacity:.85;
+}
+.lively-adinkra .adinkra-item {
+  display:flex; align-items:center; justify-content:center;
+  width:34px; height:34px; color:var(--lively-ink);
+}
+.lively-adinkra svg { width:26px; height:26px; fill:none; }
+
+.lively-edition { position:absolute; top:135px; right:48px; display:flex; gap:20px; color:var(--lively-muted); font:600 11px/1.5 "Manrope",sans-serif; letter-spacing:.08em; text-transform:uppercase; z-index:5; }
+.lively-hero-copy { position:absolute; left:20px; right:20px; bottom:146px; text-align:center; pointer-events:none; z-index:6; }
+.lively-subtitle { margin:0 0 8px; font:600 11.5px/1.4 "Manrope",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--lively-muted); }
+html.alkebulan-site body.lively-site .lively-hero-copy h1 { margin:0 0 10px; font:400 clamp(56px, 7.5vw, 100px)/.94 'Alkebulan Display',"Instrument Serif",Georgia,serif; letter-spacing:-.045em; text-transform:uppercase; text-wrap:balance; }
+.lively-hero-copy>p:not(.lively-subtitle) { margin:0 0 24px; font:italic 400 clamp(15px, 1.6vw, 20px)/1.5 "Instrument Serif",Georgia,serif; color:var(--lively-muted); letter-spacing:.01em; }
+.lively-shop-link { display:inline-flex; justify-content:center; align-items:center; gap:20px; min-height:52px; padding:6px 8px 6px 26px; border-radius:999px; background:rgba(32,33,29,.94); color:#fffdf3; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid rgba(255,255,255,.22); box-shadow:0 10px 30px rgba(27,35,26,.16); text-decoration:none; font:600 11.5px/1 "Manrope",sans-serif; letter-spacing:.1em; text-transform:uppercase; pointer-events:auto; transition:background .25s ease,transform .25s var(--lively-ease),box-shadow .25s ease; }
+html.alkebulan-site body.lively-site .lively-shop-link:hover { background:#141f1a; color:#fffdf3; transform:translateY(-2px); box-shadow:0 14px 38px rgba(27,35,26,.24); }
+.lively-link-arrow { display:grid; place-items:center; width:40px; height:40px; border-radius:50%; color:#fff; background:rgba(255,255,255,.18); box-shadow:inset 0 1px 0 #ffffff50; }
+
+/* Hero bottom coordinate bar */
+.lively-hero-coords {
+  position:absolute; bottom:0; left:0; right:0; z-index:8;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:20px 48px; border-top:1px solid rgba(32,33,29,.08);
+  font:600 11px/1.4 "Manrope",sans-serif; letter-spacing:.08em;
+  color:var(--lively-muted); pointer-events:none;
+}
+.lively-hero-coords .coords-geo,
+.lively-hero-coords .coords-look,
+.lively-hero-coords .coords-origin { pointer-events:auto; }
+.lively-hero-coords .coords-origin {
+  text-transform:uppercase; border:1px solid rgba(32,33,29,.14);
+  padding:4px 14px; border-radius:999px; background:rgba(255,255,255,.3);
+}
+
+.lively-stage-bottom { position:absolute; inset:auto 48px 56px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:18px; z-index:9; }
+.lively-scroll-link { display:inline-flex; align-items:center; gap:12px; justify-self:start; min-height:44px; color:var(--lively-ink); text-decoration:none; font:600 11px/1.4 "Manrope",sans-serif; letter-spacing:.08em; text-transform:uppercase; }
+.lively-scroll-link .nav-svg-icon { width:16px; height:16px; }
+.lively-piece-picker { display:flex; gap:5px; padding:5px; border-radius:999px; background:rgba(250,249,242,.85); backdrop-filter:blur(20px) saturate(140%); -webkit-backdrop-filter:blur(20px) saturate(140%); border:1px solid rgba(255,255,255,.6); box-shadow:inset 0 1px 0 #fff,0 8px 30px rgba(32,33,29,.08); }
+.lively-piece-picker button { position:relative; min-height:44px; min-width:96px; padding:10px 20px; border:0; border-radius:999px; background:transparent; color:var(--lively-ink); cursor:pointer; font:600 12px/1.5 "Manrope",sans-serif; letter-spacing:.04em; transition:all .2s ease; }
+.lively-piece-picker button[aria-pressed="true"] { background:#20211d; color:#fffdf4; box-shadow:0 4px 14px rgba(32,33,29,.2); }
+.lively-piece-picker button:hover:not([aria-pressed="true"]) { background:#e1e4d9; }
+.lively-motion { display:inline-flex; align-items:center; justify-content:center; gap:7px; justify-self:end; min-height:44px; padding:9px 0 9px 14px; border:0; background:transparent; color:var(--lively-ink); font:600 11px/1.5 "Manrope",sans-serif; letter-spacing:.06em; text-transform:uppercase; cursor:pointer; }
+.lively-motion svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.3; }
+.lively-play-icon { display:none; }
+.lively-motion[aria-pressed="true"] .lively-play-icon { display:block; }
+.lively-motion[aria-pressed="true"] .lively-pause-icon { display:none; }
+.lively-motion:disabled { cursor:default; opacity:.7; }
+.lively-piece-picker button:active,.lively-shop-link:active { transform:scale(.98); transition-duration:0s; }
+
+/* A quieter, shoppable passage after the moving composition. */
+.lively-collection { position:relative; padding:112px 48px 120px; background:#e8e9e1; scroll-margin-top:108px; }
+.lively-section-heading { display:flex; justify-content:space-between; align-items:end; gap:40px; max-width:1360px; margin:0 auto 52px; }
+html.alkebulan-site body.lively-site .lively-section-heading h2 { margin:0; font:400 68px/1.02 'Alkebulan Display',"Instrument Serif",Georgia,serif; letter-spacing:-.04em; }
+.lively-section-heading h2 em { color:#495c50; }
+.lively-section-heading p { margin:0 0 20px; font-size:13.5px; line-height:1.8; color:var(--lively-muted); }
+.lively-text-link { display:inline-flex; align-items:center; justify-content:space-between; gap:38px; min-height:48px; color:var(--lively-ink); border-bottom:1px solid #9ca497; text-decoration:none; font:600 12px/1.5 "Manrope",sans-serif; letter-spacing:.06em; text-transform:uppercase; }
+.lively-products { max-width:1360px; margin:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+html.alkebulan-site body.lively-site .lively-products .modern-piece { background:rgba(243,243,237,.7); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,.5); border-radius:16px; padding:10px; box-shadow:0 8px 28px rgba(34,42,30,.04); transition:transform .3s var(--lively-ease),box-shadow .3s var(--lively-ease); }
+html.alkebulan-site body.lively-site .lively-products .modern-piece:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(34,42,30,.08); }
+html.alkebulan-site body.lively-site .lively-products .modern-piece-image { background:#e2e5dd; border-radius:10px; aspect-ratio:1/1.03; overflow:hidden; }
+html.alkebulan-site body.lively-site .lively-products .modern-piece-meta { padding:22px 14px 14px; }
+html.alkebulan-site body.lively-site .lively-products .modern-piece-meta h3 { font:400 36px/1.15 'Alkebulan Display',"Instrument Serif",Georgia,serif; margin:0 0 4px; }
+.lively-story { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:9%; padding:112px 6%; max-width:1536px; margin:auto; }
+.lively-story-art { position:relative; min-height:560px; overflow:hidden; background:#192a30; border-radius:6px; }
+.lively-story-art>img { position:absolute; width:210%; max-width:none; height:140%; left:-58%; top:-14%; object-fit:cover; mix-blend-mode:lighten; }
+.lively-story-caption { position:absolute; bottom:24px; left:24px; color:#f9f4e3; font:600 11px/1.4 "Manrope",sans-serif; letter-spacing:.08em; text-transform:uppercase; }
+html.alkebulan-site body.lively-site .lively-story-copy h2 { font:400 86px/.98 'Alkebulan Display',"Instrument Serif",Georgia,serif; margin:0 0 28px; letter-spacing:-.035em; }
+.lively-story-copy h2 em { color:#495c50; }
+.lively-story-copy>p { max-width:380px; color:var(--lively-muted); font:400 14px/1.9 "Manrope",sans-serif; margin:0 0 24px; }
+.lively-care { display:grid; grid-template-columns:repeat(3,1fr); gap:48px; padding:0 48px 50px; max-width:1440px; margin:auto; }
+.lively-care>a { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:80px; color:var(--lively-ink); text-decoration:none; border-top:1px solid #c7ccbd; font:400 28px/1.2 'Alkebulan Display',"Instrument Serif",Georgia,serif; }
+.lively-replay { padding:0 32px 40px; text-align:center; }
+.lively-replay button { display:inline-flex; align-items:center; gap:12px; min-height:48px; padding:10px 14px; border:0; background:transparent; color:var(--lively-muted); font:600 11px/1.5 "Manrope",sans-serif; letter-spacing:.06em; text-transform:uppercase; cursor:pointer; }
+html.alkebulan-site body.lively-site .modern-footer { background:#1c2d32; color:#eef0e3; border-radius:0; }
+html.alkebulan-site body.lively-site .modern-footer :is(h2,h3,a,p,span) { color:inherit; }
+html.alkebulan-site body.lively-site .modern-footer .modern-footer-contact { background:#e2e8db; color:#202e28; }
+html.alkebulan-site body.lively-site .modern-footer :is(.modern-footer-top,.modern-footer-main,.modern-footer-bottom) { border-color:#71817755; }
+
+/* The intro is a bounded entrance. Clean, elegant Behance loading state. */
+.lively-loader {
+  display:none; position:fixed; inset:0; z-index:3000;
+  background:#f3f1e8; color:#20211d; pointer-events:auto; overflow:hidden;
+}
+.lively-boot .lively-loader { display:block; }
+.lively-boot .lively-navbar,.lively-boot .lively-hero-copy,.lively-boot .lively-edition,.lively-boot .lively-stage-bottom,.lively-boot .lively-adinkra,.lively-boot .lively-hero-coords { visibility:hidden; }
+.lively-loader-top {
+  position:absolute; top:28px; left:48px; right:48px;
+  display:flex; justify-content:space-between; align-items:center;
+  font:600 11px/1.5 "Manrope",sans-serif; letter-spacing:.1em; text-transform:uppercase; z-index:10;
+}
+.lively-loader-top button {
+  display:inline-flex; gap:12px; align-items:center; min-height:44px;
+  padding:8px 20px; border:1px solid rgba(32,33,29,.16); border-radius:999px;
+  background:rgba(255,255,255,.45); backdrop-filter:blur(10px); color:inherit;
+  cursor:pointer; font:600 11.5px/1.4 "Manrope",sans-serif; letter-spacing:.08em;
+  text-transform:uppercase; transition:all .2s ease;
+}
+.lively-loader-top button:hover { background:#20211d; color:#fffdf4; }
+.lively-loader-type { position:absolute; top:12%; left:48px; max-width:680px; z-index:5; }
+.lively-loader-brand { font:400 clamp(72px, 12vw, 170px)/.92 'Alkebulan Display',"Instrument Serif",Georgia,serif; letter-spacing:-.045em; color:#20211d; margin-bottom:6px; }
+.lively-loader-progress { display:flex; align-items:baseline; font:400 clamp(96px, 17vw, 220px)/.9 'Alkebulan Display',"Instrument Serif",Georgia,serif; font-variant-numeric:tabular-nums; letter-spacing:-.045em; color:#20211d; }
+.lively-loader-progress>span:last-child { font-size:.5em; margin-left:4px; }
+.lively-loader-type>p { font:600 12px/1.5 "Manrope",sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--lively-muted); margin:18px 0 0; }
+
+/* Realistic Kente sash with fringe in loader */
+.lively-loader-cloth {
+  position:absolute; bottom:24%; left:48px;
+  width:clamp(300px, 46vw, 580px); height:92px;
+  background:repeating-linear-gradient(90deg,
+    #172e3c 0px, #172e3c 34px,
+    #af955b 34px, #af955b 42px,
+    #c0a063 42px, #c0a063 76px,
+    #516244 76px, #516244 110px,
+    #b29a66 110px, #b29a66 118px,
+    #233c4b 118px, #233c4b 152px
+  );
+  box-shadow:0 18px 40px rgba(23,46,60,.16);
+  border-radius:3px 0 0 3px; z-index:4;
+}
+.lively-loader-cloth .kente-fringe {
+  position:absolute; right:-28px; top:0; bottom:0; width:30px;
+  display:flex; flex-direction:column; justify-content:space-around;
+}
+.lively-loader-cloth .kente-fringe span {
+  height:2px; background:#bba061; width:100%; border-radius:1px;
+}
+.lively-loader-cloth .kente-fringe span:nth-child(even) { background:#24434a; width:85%; }
+.lively-loader-tech-meta {
+  position:absolute; bottom:96px; left:48px; z-index:5;
+  font:500 10.5px/1.8 "Manrope",monospace; letter-spacing:.08em;
+  color:var(--lively-muted); text-transform:uppercase;
+}
+.lively-loader-tech-meta p { margin:0; }
+
+.lively-loader-bottom {
+  position:absolute; bottom:26px; left:48px; right:48px;
+  display:flex; justify-content:space-between; align-items:center;
+  font:600 11px/1.5 "Manrope",sans-serif; letter-spacing:.08em;
+  color:var(--lively-muted); border-top:1px solid rgba(32,33,29,.08);
+  padding-top:16px; z-index:10;
+}
+
+/* 404 Not Found Page */
+html.alkebulan-site body.african-modern-site.lively-site.page-404:not(.page-admin) #mainContent.lively-not-found { display:flex; min-height:100svh; }
+.lively-not-found { position:relative; display:flex; align-items:center; padding:160px 10% 120px; overflow:hidden; background:var(--lively-paper); }
+.lively-error-copy { position:relative; z-index:5; max-width:600px; }
+.lively-not-found .lively-stage { mask-image:linear-gradient(90deg,transparent 0%,transparent 38%,#000 70%); }
+.lively-error-code { font:600 11.5px/1.5 "Manrope",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--lively-muted); margin-bottom:28px; }
+html.alkebulan-site body.lively-site .lively-error-copy h1 { font:400 clamp(54px, 7.5vw, 96px)/.98 'Alkebulan Display',"Instrument Serif",Georgia,serif; letter-spacing:-.04em; color:var(--lively-ink); margin:0 0 20px; }
+.lively-error-copy>p:not(.lively-error-code) { font:400 clamp(14px, 1.4vw, 17px)/1.7 "Manrope",sans-serif; color:var(--lively-muted); margin:0 0 32px; max-width:440px; }
+.lively-shop-link--outline { background:transparent !important; color:var(--lively-ink) !important; border:1.5px solid var(--lively-ink) !important; box-shadow:none !important; }
+.lively-shop-link--outline .lively-link-arrow { background:rgba(32,33,29,.08) !important; color:var(--lively-ink) !important; box-shadow:none !important; }
+.lively-shop-link--outline:hover { background:var(--lively-ink) !important; color:#fffdf4 !important; }
+.lively-shop-link--outline:hover .lively-link-arrow { background:rgba(255,255,255,.2) !important; color:#fffdf4 !important; }
+.lively-error-copy .lively-motion { display:flex; width:max-content; padding-left:0; margin-top:24px; }
+
+@media(min-width:1700px) { .lively-hero-copy { bottom:160px; } }
+@media(max-width:1100px) {
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .brand-wordmark { font-size:50px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-links a { padding-inline:8px; font-size:11px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-icons .user-icon { display:none; }
+  .lively-adinkra { left:24px; top:110px; gap:8px 10px; }
+  .lively-adinkra .adinkra-item { width:28px; height:28px; }
+  .lively-adinkra svg { width:22px; height:22px; }
+  .lively-edition { right:30px; }
+  .lively-stage-bottom { left:30px; right:30px; }
+  .lively-hero-coords { padding:16px 30px; }
+  html.alkebulan-site body.lively-site .lively-hero-copy h1 { font-size:74px; }
+  .lively-scroll-link { max-width:140px; }
+  .lively-story { gap:6%; padding:80px 32px; }
+  .lively-story-art { min-height:480px; }
+  html.alkebulan-site body.lively-site .lively-story-copy h2 { font-size:70px; }
+  .lively-loader-brand { font-size:108px; }
+}
+@media(max-width:760px) {
+  html.alkebulan-site body.lively-site:not(.page-admin) { padding-top:100px; }
+  html.alkebulan-site body.lively-site.page-index,html.alkebulan-site body.lively-site.page-404 { padding-top:0; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar.lively-navbar,
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar.lively-navbar.scrolled { inset:12px 12px auto; height:66px; min-height:66px; border-radius:10px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-container { grid-template-columns:1fr auto; padding:0 12px 0 16px; gap:4px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .logo { grid-column:1; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .brand-mark { width:22px; height:22px; margin-right:8px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .brand-wordmark { font-size:34px; letter-spacing:-.035em; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-links { display:none; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-icons { grid-column:2; gap:0; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-icons :is(a,button) { min-width:40px; width:40px; flex-basis:40px; }
+  .lively-hero { min-height:740px; height:100svh; max-height:980px; }
+  .lively-adinkra { display:none; }
+  .lively-edition { top:95px; right:20px; font-size:9.5px; }
+  .lively-hero-copy { bottom:180px; left:18px; right:18px; }
+  html.alkebulan-site body.lively-site .lively-hero-copy h1 { font-size:52px; line-height:1; }
+  .lively-hero-copy>p:not(.lively-subtitle) { font-size:14px; margin-bottom:18px; }
+  .lively-shop-link { min-height:50px; font-size:11px; }
+  .lively-hero-coords { padding:10px 18px; font-size:9.5px; }
+  .lively-stage-bottom { inset:auto 20px 48px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  .lively-piece-picker { order:-1; width:max-content; margin:0 auto; }
+  .lively-stage-bottom::before { content:""; order:0; width:100%; height:0; }
+  .lively-scroll-link { order:1; max-width:none; font-size:10px; gap:8px; }
+  .lively-motion { order:2; font-size:10px; }
+  .lively-piece-picker button { min-width:84px; padding-inline:14px; }
+  .lively-static-product { inset:17% -17% 38%; }
+  .lively-collection { padding:64px 22px 60px; }
+  .lively-section-heading { display:block; margin-bottom:30px; }
+  html.alkebulan-site body.lively-site .lively-section-heading h2 { font-size:46px; margin-bottom:20px; }
+  .lively-section-heading>div { display:flex; align-items:end; gap:12px; justify-content:space-between; }
+  .lively-section-heading p { font-size:11px; margin:0; }
+  .lively-section-heading .lively-text-link { font-size:11px; gap:10px; max-width:125px; flex-shrink:0; }
+  .lively-products { grid-template-columns:1fr; gap:24px; }
+  html.alkebulan-site body.lively-site .lively-products .modern-piece-image { aspect-ratio:1/.9; }
+  .lively-story { grid-template-columns:1fr; gap:38px; padding:60px 22px; }
+  .lively-story-art { min-height:430px; }
+  html.alkebulan-site body.lively-site .lively-story-copy h2 { font-size:66px; }
+  .lively-story-copy>p { font-size:13px; }
+  .lively-care { grid-template-columns:1fr; gap:0; padding:0 22px 28px; }
+  .lively-care>a { min-height:80px; font-size:28px; }
+  .lively-loader-top,.lively-loader-bottom { left:20px; right:20px; font-size:9.5px; }
+  .lively-loader-top { top:18px; }
+  .lively-loader-type { top:18%; left:20px; right:20px; }
+  .lively-loader-brand { font-size:56px; }
+  .lively-loader-progress { font-size:110px; margin-top:10px; }
+  .lively-loader-cloth { bottom:28%; left:20px; height:60px; width:calc(100% - 70px); }
+  .lively-loader-tech-meta { bottom:90px; left:20px; font-size:9.5px; }
+  html.alkebulan-site body.african-modern-site.lively-site.page-404:not(.page-admin) #mainContent.lively-not-found { min-height:max(860px,100svh); }
+  .lively-not-found { flex-direction:column; padding:150px 24px 0; align-items:start; }
+  .lively-not-found .lively-stage { position:relative; order:2; inset:auto; flex-shrink:0; height:280px; width:calc(100% + 48px); max-width:none; margin:24px -24px 0; mask-image:linear-gradient(180deg,transparent 0%,#000 24%); }
+  html.alkebulan-site body.lively-site .lively-error-copy h1 { font-size:60px; }
+  .lively-error-copy>p:not(.lively-error-code) { font-size:12px; }
+}
+@media(max-width:370px) {
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .brand-wordmark { font-size:29px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-container { padding-left:10px; }
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar .nav-icons .search-icon { display:none; }
+  html.alkebulan-site body.lively-site .lively-hero-copy h1 { font-size:44px; }
+  .lively-piece-picker button { min-width:76px; padding-inline:12px; }
+  .lively-loader-brand { font-size:46px; }
+  .lively-section-heading>div { display:block; }
+  .lively-section-heading .lively-text-link { max-width:none; margin-top:12px; }
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar.lively-navbar,
+  html.alkebulan-site body.lively-site:not(.page-admin) #navbar.lively-navbar.scrolled,
+  .lively-piece-picker { background:#f4f3e9; backdrop-filter:none; -webkit-backdrop-filter:none; outline:1px solid #858d7e; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .lively-site * { scroll-behavior:auto !important; }
+  .lively-loader { display:none !important; }
+  .lively-boot .lively-navbar,.lively-boot .lively-hero-copy,.lively-boot .lively-edition,.lively-boot .lively-stage-bottom { visibility:visible; }
+}
+
+/* Keep the visual decisions above the legacy storefront's specificity. */
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) #navbar .brand-mark { display:block !important; width:34px; height:34px; object-fit:contain; margin-right:12px; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) #navbar .nav-icons .hamburger { display:flex !important; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-shop-link,
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-shop-link>span { color:#fffdf3; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-products .modern-piece-meta h3 { font:400 36px/1.15 'Alkebulan Display',"Instrument Serif",Georgia,serif; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer { background:#1c2d32; color:#eef0e3; border-radius:0; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer :is(h2,h3,a,p,span) { color:inherit; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer .modern-footer-contact { background:#e2e8db; color:#202e28; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer :is(.modern-footer-top,.modern-footer-main,.modern-footer-bottom) { border-color:#71817755; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-story-art>img { mix-blend-mode:normal; width:320%; height:220%; left:-108%; top:-72%; }
+
+html.alkebulan-site body.african-modern-site.lively-site.page-index:not(.page-admin),
+html.alkebulan-site body.african-modern-site.lively-site.page-404:not(.page-admin) { padding-top:0; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-shop-link { background:rgba(27,38,32,.92); backdrop-filter:blur(16px) saturate(125%); -webkit-backdrop-filter:blur(16px) saturate(125%); box-shadow:inset 0 1px 0 #ffffff45,0 7px 26px #1b231a20; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer-bottom { color:#c8d3ca; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer-brand img { filter:brightness(0) invert(1); }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-footer-contact { display:flex; align-items:center; justify-content:space-between; padding:17px 24px; width:200px; min-height:56px; border-radius:999px; }
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-products .modern-piece-image img,
+html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .modern-piece-image img {
+  clip-path: none !important;
+  -webkit-clip-path: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+.lively-collection #catalogStatusBanner { margin:0 auto 32px; max-width:1360px; border-radius:8px; }
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+  html.alkebulan-site body.african-modern-site.lively-site:not(.page-admin) .lively-shop-link { background:#24362c; backdrop-filter:none; -webkit-backdrop-filter:none; }
+}
+
+/* Smooth Scroll Engine */
+html.lenis,html.lenis body{height:auto;}
+.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip;}
+.lenis [data-lenis-prevent],.lenis [data-lenis-prevent-wheel],.lenis [data-lenis-prevent-touch],.lenis [data-lenis-prevent-vertical],.lenis [data-lenis-prevent-horizontal]{overscroll-behavior:contain;}
+.lenis.lenis-smooth iframe{pointer-events:none;}
+.lenis.lenis-autoToggle{transition-property:overflow;transition-duration:1ms;transition-behavior:allow-discrete;}
+
+/* Full-site ambient 3D living background */
+.lively-ambient-stage {
+  position:fixed; inset:0; width:100vw; height:100vh;
+  z-index:0; pointer-events:none; overflow:hidden; opacity:.92;
+  will-change:transform; transform:translateZ(0);
+}
+.lively-ambient-stage canvas {
+  display:block; width:100%; height:100%; pointer-events:none;
+}
+html.alkebulan-site body.lively-site {
+  position:relative; background:var(--lively-paper);
+}
+html.alkebulan-site body.lively-site :is(main,#mainContent,header,footer,.container,.luxury-navbar) {
+  position:relative; z-index:2;
+}
+
+/* Glassmorphic panels, cards & content blocks across all secondary pages */
+html.alkebulan-site body.lively-site :is(.cart-container,.cart-items-wrapper,.cart-items,.cart-summary,.order-summary,.checkout-container,.contact-form-container,.contact-info-card,.dashboard-content,.profile-card,.order-card,.wishlist-grid,.legal-content,.policy-container,.faq-section,.about-story-grid) {
+  background:rgba(247,246,238,.78);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border:1px solid rgba(255,255,255,.65);
+  box-shadow:0 12px 36px rgba(34,42,30,.05);
+  border-radius:14px;
+}
+
+/* Primary Sans (Poppins/Manrope) & Display Typography Harmony */
+html.alkebulan-site body.lively-site {
+  font-family: 'Poppins', 'Manrope', system-ui, -apple-system, sans-serif;
+  font-size-adjust: from-font;
+}
+@supports not (font-size-adjust: from-font) {
+  html.alkebulan-site body.lively-site { line-height: 1.6; }
+}
+html.alkebulan-site body.lively-site :is(.checkout-btn,.modern-button,.lively-shop-link,.btn-primary) {
+  font-family: 'Poppins', 'Manrope', sans-serif;
+  font-weight: 500;
+  letter-spacing: .04em;
+}
+
+
+
+/* ==========================================================================
+   ACT I: THE MONOLITH HERO EXTENSIONS
+   ========================================================================== */
+.lively-editorial-datum {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.lively-editorial-datum .datum-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  background: var(--lively-ink, #20211d);
+  color: #fffdf4;
+  border-radius: 4px;
+  font: 700 9.5px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.lively-editorial-datum .datum-coords {
+  font: 600 10.5px/1.4 "Manrope", monospace;
+  letter-spacing: 0.1em;
+  color: var(--lively-muted, #5e6056);
+}
+.lively-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+.lively-archive-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  color: var(--lively-ink, #20211d);
+  text-decoration: none;
+  font: 600 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(32, 33, 29, 0.25);
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+.lively-archive-jump:hover {
+  border-color: var(--lively-ink, #20211d);
+  opacity: 0.8;
+}
+.lively-archive-jump .nav-svg-icon {
+  width: 14px;
+  height: 14px;
+}
+
+/* Enhanced Piece Picker Buttons with Price & Index */
+.lively-piece-picker button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+}
+.lively-piece-picker .piece-idx {
+  font: 600 10px/1 "Manrope", monospace;
+  opacity: 0.6;
+}
+.lively-piece-picker .piece-name {
+  font-weight: 600;
+}
+.lively-piece-picker .piece-badge {
+  display: inline-block;
+  font: 600 9.5px/1 "Poppins", sans-serif;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(32, 33, 29, 0.08);
+  color: inherit;
+}
+.lively-piece-picker button[aria-pressed="true"] .piece-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fffdf4;
+}
+
+/* ==========================================================================
+   ACT II: THE WEARABLE ARCHIVE (ASYMMETRICAL EDITORIAL RUNWAY SPREAD)
+   ========================================================================== */
+.lively-wearable-archive {
+  position: relative;
+  padding: 140px 6% 160px;
+  background: #ebe9df;
+  scroll-margin-top: 100px;
+}
+.lively-wearable-archive .heading-kicker {
+  font: 700 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #a65b45; /* Burnt Terracotta */
+  margin-bottom: 12px;
+}
+.lively-wearable-archive .heading-description {
+  max-width: 520px;
+}
+.lively-wearable-archive .heading-description p {
+  font: 400 14px/1.8 "Manrope", sans-serif;
+  color: var(--lively-muted, #5e6056);
+  margin-bottom: 20px;
+}
+
+/* Asymmetric Runway Grid Layout */
+.runway-spread {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* Base Runway Piece */
+.runway-piece {
+  position: relative;
+  background: rgba(246, 245, 238, 0.82);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 16px 48px rgba(34, 42, 30, 0.06);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.4s var(--lively-ease, ease), box-shadow 0.4s var(--lively-ease, ease);
+}
+.runway-piece:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(34, 42, 30, 0.1);
+}
+.archival-number {
+  font: 700 10px/1.4 "Manrope", monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a65b45;
+  margin-bottom: 12px;
+}
+.runway-piece-title {
+  margin: 0 0 14px;
+  font: 400 clamp(38px, 4vw, 56px)/1.04 'Alkebulan Display', "Instrument Serif", Georgia, serif;
+  letter-spacing: -0.035em;
+  color: var(--lively-ink, #20211d);
+}
+.runway-piece-lore {
+  margin: 0 0 24px;
+  font: 400 14px/1.8 "Manrope", sans-serif;
+  color: var(--lively-muted, #5e6056);
+}
+.runway-piece-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+.spec-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(32, 33, 29, 0.05);
+  border-radius: 999px;
+  font: 600 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--lively-ink, #20211d);
+}
+.runway-piece-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(32, 33, 29, 0.08);
+}
+.lively-buy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: var(--lively-ink, #20211d);
+  color: #fffdf4;
+  text-decoration: none;
+  font: 600 11.5px/1 "Manrope", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+.lively-buy-btn:hover {
+  background: #14201a;
+  transform: translateY(-2px);
+}
+.lively-buy-btn .nav-svg-icon {
+  width: 14px;
+  height: 14px;
+}
+.runway-price {
+  font: 600 16px/1.4 "Poppins", sans-serif;
+  color: var(--lively-ink, #20211d);
+  letter-spacing: -0.01em;
+}
+
+/* Piece 01: Dominant Spread (Ijele) */
+.runway-piece-dominant {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+}
+.runway-piece-dominant .runway-piece-meta {
+  padding: 44px 44px 32px;
+}
+.runway-piece-dominant .runway-piece-media {
+  padding: 0 44px 44px;
+}
+.runway-piece-dominant .modern-piece-image {
+  aspect-ratio: 16/11;
+  background: #dfded3;
+  border-radius: 14px;
+}
+
+/* Piece 02: Offset Pedestal (Durbar) */
+.runway-piece-offset {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  margin-top: 60px;
+}
+.runway-piece-offset .runway-piece-media {
+  padding: 36px 36px 20px;
+}
+.runway-piece-offset .runway-piece-meta {
+  padding: 0 36px 36px;
+}
+.runway-piece-offset .modern-piece-image {
+  aspect-ratio: 1;
+  background: #dfded3;
+  border-radius: 14px;
+}
+.runway-piece-offset .archival-number {
+  color: #b49a60; /* Royal Gold */
+}
+
+/* Piece 03: Full-Width Horizontal Runway (Dùn Dùn) */
+.runway-piece-horizontal {
+  grid-column: 1 / -1;
+  margin-top: 24px;
+}
+.horizontal-runway-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 56px;
+  padding: 48px;
+}
+.runway-piece-horizontal .modern-piece-image {
+  aspect-ratio: 16/11;
+  background: #dfded3;
+  border-radius: 14px;
+}
+.acoustic-spectrum {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+.freq-pill {
+  padding: 4px 10px;
+  background: #172d36;
+  color: #fffdf4;
+  border-radius: 4px;
+  font: 600 10.5px/1 "Manrope", monospace;
+  letter-spacing: 0.06em;
+}
+
+/* ==========================================================================
+   ACT III: THE LIVING CULTURAL MANIFESTO
+   ========================================================================== */
+.lively-manifesto {
+  position: relative;
+  padding: 160px 8%;
+  background: #111210; /* Obsidian Ink */
+  color: #f4f1e8;      /* Ivory Daylight */
+  overflow: hidden;
+}
+.manifesto-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.manifesto-kicker {
+  font: 700 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #a65b45; /* Burnt Terracotta */
+  margin-bottom: 36px;
+}
+.manifesto-statement {
+  margin: 0 0 56px;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.manifesto-line {
+  display: block;
+  font: 400 clamp(42px, 5.5vw, 84px)/1.02 'Alkebulan Display', "Instrument Serif", Georgia, serif;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+.manifesto-accent {
+  color: #a65b45; /* Burnt Terracotta accent */
+  font-style: italic;
+}
+.manifesto-prose {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 60px;
+  align-items: end;
+  padding-top: 48px;
+  border-top: 1px solid rgba(244, 241, 232, 0.15);
+}
+.manifesto-prose p {
+  margin: 0;
+  font: 400 16px/1.9 "Manrope", sans-serif;
+  color: rgba(244, 241, 232, 0.78);
+  max-width: 640px;
+}
+.manifesto-signature {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sig-title {
+  font: 700 13px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f4f1e8;
+}
+.sig-location {
+  font: 600 11px/1.4 "Manrope", monospace;
+  letter-spacing: 0.1em;
+  color: rgba(244, 241, 232, 0.5);
+}
+
+/* ==========================================================================
+   ACT IV: CULTURAL PROVENANCE & MATERIAL ANATOMY
+   ========================================================================== */
+.lively-provenance {
+  position: relative;
+  padding: 140px 6%;
+  background: var(--lively-paper, #f3f1e8);
+}
+.provenance-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+}
+.provenance-kicker {
+  display: inline-block;
+  font: 700 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #a65b45;
+  margin-bottom: 12px;
+}
+.provenance-history h2 {
+  font: 400 clamp(44px, 4.5vw, 64px)/1.05 'Alkebulan Display', "Instrument Serif", Georgia, serif;
+  letter-spacing: -0.035em;
+  margin: 0 0 48px;
+  color: var(--lively-ink, #20211d);
+}
+.provenance-history h2 em {
+  color: #172d36;
+  font-style: italic;
+}
+.provenance-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.provenance-item {
+  padding: 28px 32px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(32, 33, 29, 0.08);
+  border-radius: 14px;
+}
+.provenance-item h4 {
+  margin: 0 0 10px;
+  font: 600 15px/1.4 "Manrope", sans-serif;
+  color: var(--lively-ink, #20211d);
+}
+.provenance-item p {
+  margin: 0;
+  font: 400 13.5px/1.8 "Manrope", sans-serif;
+  color: var(--lively-muted, #5e6056);
+}
+.provenance-craft h3 {
+  font: 400 clamp(36px, 3.5vw, 48px)/1.1 'Alkebulan Display', "Instrument Serif", Georgia, serif;
+  letter-spacing: -0.03em;
+  margin: 0 0 36px;
+  color: var(--lively-ink, #20211d);
+}
+.craft-specs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.craft-specs-list li {
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(32, 33, 29, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.craft-specs-list strong {
+  font: 600 14px/1.4 "Manrope", sans-serif;
+  color: var(--lively-ink, #20211d);
+}
+.craft-specs-list span {
+  font: 400 13px/1.7 "Manrope", sans-serif;
+  color: var(--lively-muted, #5e6056);
+}
+.craft-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.craft-pill {
+  padding: 6px 16px;
+  background: var(--lively-ink, #20211d);
+  color: #fffdf4;
+  border-radius: 999px;
+  font: 600 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   ACT V: ARCHITECTURAL FOOTER & CONCIERGE
+   ========================================================================== */
+.lively-atelier-footer {
+  position: relative;
+  background: #162429; /* Imperial Indigo tone */
+  color: #f4f1e8;
+  padding: 48px 6% 36px;
+  overflow: hidden;
+}
+.footer-clocks-bar {
+  max-width: 1400px;
+  margin: 0 auto 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(244, 241, 232, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.clock-unit {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 11px/1 "Manrope", monospace;
+  letter-spacing: 0.1em;
+}
+.clock-city {
+  color: #a65b45;
+  font-weight: 700;
+}
+.clock-time {
+  color: rgba(244, 241, 232, 0.7);
+}
+.concierge-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  background: rgba(244, 241, 232, 0.12);
+  color: #f4f1e8;
+  border-radius: 999px;
+  text-decoration: none;
+  font: 600 11px/1.4 "Manrope", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.concierge-button:hover {
+  background: #a65b45;
+  color: #fffdf4;
+  transform: translateY(-2px);
+}
+.concierge-button .nav-svg-icon {
+  width: 13px;
+  height: 13px;
+}
+.lively-atelier-footer .lively-care {
+  border-bottom: 1px solid rgba(244, 241, 232, 0.12);
+  padding: 0 0 36px;
+}
+.lively-atelier-footer .lively-care > a {
+  color: #f4f1e8;
+  border-top-color: rgba(244, 241, 232, 0.15);
+}
+.lively-atelier-footer .lively-replay button {
+  color: rgba(244, 241, 232, 0.5);
+}
+.lively-atelier-footer .lively-replay button:hover {
+  color: #f4f1e8;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN SYSTEM (ACT I - V)
+   ========================================================================== */
+@media (max-width: 1100px) {
+  .runway-spread {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .runway-piece-offset {
+    margin-top: 0;
+  }
+  .horizontal-runway-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 36px;
+  }
+  .provenance-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .manifesto-prose {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .manifesto-signature {
+    text-align: left;
+  }
+}
+
+@media (max-width: 768px) {
+  .lively-wearable-archive {
+    padding: 80px 20px 96px;
+  }
+  .runway-piece-dominant .runway-piece-meta,
+  .runway-piece-dominant .runway-piece-media,
+  .runway-piece-offset .runway-piece-meta,
+  .runway-piece-offset .runway-piece-media,
+  .horizontal-runway-inner {
+    padding: 24px;
+  }
+  .runway-piece-title {
+    font-size: 34px;
+  }
+  .lively-manifesto {
+    padding: 96px 20px;
+  }
+  .manifesto-line {
+    font-size: 34px;
+  }
+  .lively-provenance {
+    padding: 80px 20px;
+  }
+  .footer-clocks-bar {
+    justify-content: flex-start;
+    gap: 16px;
+  }
+}
