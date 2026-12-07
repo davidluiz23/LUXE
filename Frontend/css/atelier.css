@@ -1,0 +1,184 @@
+/* ALKEBULAN / living gallery. The product and the reading surface lead. */
+@font-face{font-family:'Alkebulan Atelier';src:url('../assets/fonts/alkebulan-atelier-display.woff2?v=1.1') format('woff2');font-display:swap;font-weight:400}
+:root{--at-paper:#eeeae2;--at-ink:#22231e;--at-muted:#64645a;--at-line:#cfcbc1;--at-surface:#e5e1d8;--at-white:#faf8f3;--at-bronze:#8a6946;--at-serif:'Instrument Serif',Georgia,serif;--at-sans:'Manrope',Arial,sans-serif;--at-display:'Alkebulan Atelier',var(--at-serif);--at-edge:clamp(22px,4.5vw,80px)}
+html:has(.atelier-site){scroll-padding-top:90px;scrollbar-color:#aaa69a var(--at-paper)}
+html body.atelier-site{margin:0;padding:0;background:var(--at-paper);color:var(--at-ink);font:400 15px/1.65 var(--at-sans);--font-heading:var(--at-serif);--font-display:var(--at-serif);--font-body:var(--at-sans);--primary-color:var(--at-ink);--secondary-color:var(--at-bronze);--text-color:var(--at-ink);--text-light:var(--at-muted);--light-bg:var(--at-paper);--border-color:var(--at-line);overflow-x:clip}
+body.atelier-site *,body.atelier-site *::before,body.atelier-site *::after{box-sizing:border-box}
+body.atelier-site [hidden]{display:none!important}
+body.atelier-site h1,body.atelier-site h2,body.atelier-site h3{font-family:var(--at-serif);font-weight:400;letter-spacing:-.025em;color:inherit;text-transform:none;line-height:1.08}
+body.atelier-site p{color:inherit}
+body.atelier-site a{color:inherit;text-decoration:none}
+body.atelier-site button,body.atelier-site input,body.atelier-site select,body.atelier-site textarea{font:inherit}
+body.atelier-site button{cursor:pointer}
+body.atelier-site button:disabled{cursor:not-allowed;opacity:.55}
+body.atelier-site img{max-width:100%;display:block}
+body.atelier-site svg:not([role=img]){width:20px;height:20px;flex-shrink:0;vertical-align:middle}
+body.atelier-site :focus-visible{outline:2px solid var(--at-bronze);outline-offset:5px}
+body.atelier-site ::selection{background:var(--at-ink);color:var(--at-paper)}
+body.atelier-site input,body.atelier-site textarea{caret-color:var(--at-bronze)}
+body.atelier-site .atelier-announcement{position:relative;z-index:1100;display:flex;align-items:center;justify-content:center;gap:24px;min-height:48px;padding:4px var(--at-edge);background:var(--at-ink);color:var(--at-paper);font:400 12px/1.6 var(--at-sans)}
+.atelier-announcement p{margin:0;max-width:75ch}.atelier-announcement strong{font-weight:600;margin-right:8px}.atelier-announcement button{flex:none;min-height:44px;min-width:44px;padding:8px 0;border:0;background:none;color:inherit;font-size:12px;text-decoration:underline;text-underline-offset:4px}
+body.atelier-site .container,.at-shell{width:calc(100% - var(--at-edge)*2);max-width:1440px;margin-inline:auto;padding-inline:0}
+body.atelier-site .section{padding:64px 0}
+.at-button,.at-link{display:inline-flex;align-items:center;justify-content:space-between;gap:30px;min-height:48px;font:500 13px/1.4 var(--at-sans);text-decoration:none}
+body.atelier-site .at-button{background:var(--at-ink);color:var(--at-white);border:1px solid var(--at-ink);padding:15px 23px;border-radius:2px;transition:background .25s,transform .25s}
+body.atelier-site .at-button:hover{background:#444438;transform:translateY(-2px)}
+.at-link{padding:10px 0;border-bottom:1px solid currentColor}
+.at-link svg{transition:transform .25s}.at-link:hover svg{transform:translate(3px,-3px)}
+/* Quiet persistent navigation, not an inset panel. */
+body.atelier-site #navbar.atelier-header{position:sticky;top:0;z-index:1000;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:28px;width:100%;height:68px;min-height:0;padding:0 var(--at-edge);margin:0;border:0;border-bottom:1px solid var(--at-line);border-radius:0;background:var(--at-paper);box-shadow:none;color:var(--at-ink)}
+.atelier-brand{display:inline-flex;align-items:center;gap:10px;width:max-content;max-width:100%;font:400 20px/1 var(--at-display);letter-spacing:-.02em}
+.atelier-brand img{width:23px;height:23px;object-fit:contain}
+.atelier-nav{display:flex;gap:28px}.atelier-nav a,.atelier-tools a,.atelier-tools button{font:500 12px/1.4 var(--at-sans)}
+.atelier-nav a{position:relative;padding:16px 0}.atelier-nav a::after{content:'';position:absolute;left:0;right:0;bottom:10px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s}.atelier-nav a:hover::after,.atelier-nav a[aria-current=page]::after{transform:scaleX(1)}
+.atelier-tools{display:flex;justify-content:flex-end;align-items:center;gap:20px}.atelier-tools .atelier-icon{display:grid;place-items:center;width:40px;height:44px;background:transparent;border:0;padding:0;color:inherit}
+.atelier-tools .atelier-bag{display:flex;align-items:center;gap:8px;min-height:44px;white-space:nowrap}.atelier-tools .cart-count{position:static;display:grid;place-items:center;width:20px;height:20px;padding:0;background:transparent;color:inherit;border:1px solid var(--at-line);border-radius:50%;font:500 10px/1 var(--at-sans)}
+.atelier-menu-toggle{display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:44px;height:44px;padding:0;border:0;background:none;color:inherit}.atelier-menu-toggle span{width:21px;height:1px;background:currentColor}
+body.atelier-site .atelier-menu{position:fixed;inset:0;z-index:1200;display:flex;flex-direction:column;padding:26px var(--at-edge);background:var(--at-paper);transform:translateY(-105%);visibility:hidden;opacity:1;transition:transform .45s cubic-bezier(.22,1,.36,1),visibility .45s;border:0;border-radius:0;width:100%;height:100dvh;overflow:auto}
+body.atelier-site .atelier-menu.active{transform:none;visibility:visible}
+.atelier-menu #mobileClose{align-self:flex-end;display:flex;align-items:center;gap:12px;min-height:44px;background:none;border:0;color:inherit;font-size:12px}
+.atelier-menu nav{display:grid;gap:14px;margin:auto 0}.atelier-menu nav a{font:400 clamp(34px,8vw,64px)/1.15 var(--at-serif)}.atelier-menu-help{font-size:13px;padding:18px 0}
+body.atelier-site.mobile-nav-open{overflow:hidden}.atelier-noscript{display:flex;gap:22px;padding:15px var(--at-edge);font-size:12px}
+/* One world, four authored compositions. */
+.atelier-world-sequence{position:relative;isolation:isolate;}
+.atelier-world-stage{position:sticky;top:68px;height:calc(100svh - 68px);width:100%;z-index:0;overflow:hidden;pointer-events:none}
+.atelier-world-stage canvas{display:block;width:100%;height:100%}
+.atelier-chapters{position:relative;margin-top:calc(-100svh + 68px);z-index:1;pointer-events:none}
+.atelier-chapter{min-height:calc(100svh - 68px);height:calc(100svh - 68px);position:relative;display:flex;align-items:center;padding:70px var(--at-edge) 110px}
+.atelier-chapter-copy{width:42%;max-width:590px;position:relative;z-index:2;pointer-events:auto}
+body.atelier-site .atelier-chapter h1{font:400 clamp(60px,6.5vw,96px)/.98 var(--at-display);letter-spacing:-.03em;margin:0 0 30px;text-wrap:balance}
+body.atelier-site .atelier-chapter h1 em{font-style:normal}
+body.atelier-site .atelier-chapter h2{font:400 clamp(76px,8vw,112px)/1 var(--at-display);margin:0 0 14px;letter-spacing:-.025em}
+.atelier-chapter-copy>p{font-size:15px;line-height:1.8;max-width:360px;margin:0 0 30px;color:var(--at-muted)}
+.atelier-chapter-copy>p.atelier-chapter-tagline{font:400 25px/1.3 var(--at-serif);color:var(--at-ink);margin-bottom:23px}
+.atelier-chapter .at-scroll{display:flex;align-items:center;gap:16px;width:max-content;min-height:44px;margin-top:38px;font-size:11px;color:var(--at-muted)}
+.atelier-world-fallback{position:absolute;right:2%;top:10%;width:58%;height:80%;margin:0;z-index:0}.atelier-world-fallback img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.atelier-world-sequence:has([data-renderer=ready]) .atelier-world-fallback{visibility:hidden}
+.atelier-story-controls{position:sticky;bottom:28px;height:0;display:flex;justify-content:space-between;align-items:center;padding-inline:var(--at-edge);z-index:3;transform:translateY(-28px)}
+.atelier-story-controls nav{display:flex;gap:24px}.atelier-story-controls a,.atelier-story-controls button{font:500 11px/1.4 var(--at-sans);color:var(--at-muted);min-height:36px;display:flex;align-items:center;border:0;background:none;padding:8px 0}.atelier-story-controls a.is-active{color:var(--at-ink);border-bottom:1px solid currentColor}
+.atelier-loading{position:fixed;right:24px;bottom:24px;z-index:900;display:flex;gap:10px;align-items:center;padding:10px 14px;background:var(--at-paper);border:1px solid var(--at-line);font-size:11px;transition:opacity .3s;pointer-events:none}.atelier-loading img{width:22px;height:22px;animation:atelier-breathe 1.2s ease-in-out infinite alternate}@keyframes atelier-breathe{to{opacity:.35;transform:scale(.88)}}
+/* The collection is an open spread, with imagery as its only large surface. */
+.atelier-collection{padding-block:110px}.atelier-section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:50px}
+body.atelier-site .atelier-section-heading h2{font:400 clamp(44px,5vw,72px)/1.05 var(--at-display);margin:0}.atelier-section-heading p{font-size:13px;color:var(--at-muted);margin:0}
+body.atelier-site .modern-catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:42px 24px;align-items:start}
+body.atelier-site .modern-piece{min-width:0;position:relative;display:block;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;color:var(--at-ink)}
+body.atelier-site .modern-piece-media{position:relative;overflow:hidden;background:var(--at-surface);border:0;border-radius:2px;isolation:isolate}
+body.atelier-site .modern-piece-image{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/2;overflow:hidden;background:transparent;border:0;border-radius:0}
+body.atelier-site .modern-piece-image img{width:100%;height:100%;position:relative;inset:auto;object-fit:contain;clip-path:none;mix-blend-mode:normal;transform:scale(1);transition:transform .65s cubic-bezier(.2,.7,.3,1);filter:none}
+body.atelier-site .modern-piece:hover .modern-piece-image img{transform:scale(1.04)}
+body.atelier-site .modern-piece-arrow{position:absolute;right:18px;bottom:18px;display:grid;place-items:center;width:34px;height:34px;background:transparent;color:var(--at-ink);border:0;border-radius:0}
+body.atelier-site .modern-piece-save{position:absolute;right:14px;top:14px;z-index:2;width:40px;height:40px;display:grid;place-items:center;background:var(--at-paper);color:var(--at-ink);border:0;border-radius:50%;opacity:1;padding:0}
+body.atelier-site .modern-piece-save[aria-pressed=true]{background:var(--at-ink);color:var(--at-paper)}
+body.atelier-site .modern-piece-meta{display:flex;align-items:start;justify-content:space-between;gap:16px;padding:21px 0 13px;border:0}
+body.atelier-site .modern-piece-meta h3{font:400 29px/1.1 var(--at-display);margin:0 0 7px}.modern-piece-meta p{margin:0;font-size:11px;color:var(--at-muted)}
+body.atelier-site .modern-piece-price{text-align:right;font:500 13px/1.5 var(--at-sans);white-space:nowrap}.modern-piece-price small{display:block;font-size:11px;color:var(--at-muted)}
+body.atelier-site .modern-piece-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:0;border:0}
+body.atelier-site .modern-piece-action{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;min-height:44px;background:transparent;color:var(--at-ink);border:0;border-top:1px solid var(--at-line);border-radius:0;padding:12px 0;font:500 12px/1.4 var(--at-sans)}
+body.atelier-site .modern-piece-review{display:none}.modern-piece-loading{position:absolute;inset:0;display:none;place-items:center;pointer-events:none}.is-image-loading .modern-piece-loading{display:grid}.modern-piece-loading svg{width:24px;height:24px}
+.modern-piece-skeleton .modern-piece-image{background:var(--at-surface);display:grid;place-items:center}.modern-piece-skeleton svg{width:28px;height:28px}.modern-catalog-empty,.collection-empty{grid-column:1/-1;padding:60px 0;max-width:600px}.modern-catalog-empty h3{font-size:38px}
+.atelier-story-strip{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:10%;padding-block:40px 130px}.atelier-story-art{height:540px;overflow:hidden;background:#ddd4c8}.atelier-story-art img{width:100%;height:100%;object-fit:cover}.atelier-story-strip h2{font:400 clamp(42px,5vw,70px)/1.02 var(--at-display);margin:0 0 28px}.atelier-story-strip p{max-width:390px;color:var(--at-muted);margin-bottom:26px}
+/* Catalog hierarchy and compact controls. */
+body.atelier-site .poster-catalog-hero{display:block;padding:70px var(--at-edge) 42px;background:transparent;min-height:0;border:0;margin:0}
+body.atelier-site .poster-catalog-hero h1{font:400 clamp(48px,6vw,80px)/1 var(--at-display);margin:0 0 20px;max-width:100%;letter-spacing:-.025em}
+body.atelier-site .poster-catalog-heading>p{font-size:14px;color:var(--at-muted);margin:0 0 30px}
+.poster-catalog-art{display:none}.poster-collection-nav{display:flex;gap:24px;font-size:12px}.poster-collection-nav a{padding:8px 0}.poster-collection-nav [aria-current=page]{border-bottom:1px solid var(--at-ink)}
+body.atelier-site .modern-catalog{width:calc(100% - var(--at-edge)*2);max-width:1440px;margin:auto;padding-bottom:100px}
+.modern-catalog-tools,.modern-catalog-controls{display:flex;align-items:center;justify-content:space-between;gap:25px;border-top:1px solid var(--at-line);padding:20px 0;margin-bottom:10px;font-size:12px}
+.modern-select-label{display:flex;align-items:center;gap:12px}.modern-select-label select,.modern-catalog-controls select{background:transparent;border:0;color:var(--at-ink);min-height:44px;max-width:210px}
+.modern-catalog-count{margin:0;color:var(--at-muted)}.modern-catalog-refine{border-bottom:1px solid var(--at-line);margin-bottom:30px;font-size:12px}.modern-catalog-refine summary{cursor:pointer;min-height:44px;padding:8px 0}.modern-filter-fields{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:28px;padding:20px 0 28px}.modern-filter-field{border:0;margin:0;padding:0}.modern-filter-field legend{font-size:12px;margin-bottom:12px}.modern-filter-options{display:flex;gap:14px;flex-wrap:wrap}.modern-filter-options a.active{border-bottom:1px solid currentColor}.modern-filter-price{display:flex;justify-content:space-between;font-size:11px}.modern-filter-field input[type=range]{width:100%;accent-color:var(--at-ink)}.modern-filter-reset{align-self:center;background:transparent;border:0;text-decoration:underline;min-height:44px}.modern-catalog-query{display:flex;justify-content:space-between;padding:15px 0;font-size:13px}
+/* Product detail: image on the left, decision on the right. */
+body.atelier-site .poster-product-breadcrumb{display:none}
+body.atelier-site .product-section{padding:32px 0 72px;background:transparent}
+body.atelier-site .product-details{padding:0;background:transparent;border:0;border-radius:0;box-shadow:none}
+body.atelier-site .piece-masthead{display:flex;justify-content:space-between;padding:0 0 28px;font-size:12px}.piece-masthead>span{display:none}
+body.atelier-site .piece-masthead a{display:inline-flex;align-items:center;min-height:44px}
+body.atelier-site .product-detail-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:7%;align-items:start}
+body.atelier-site .product-gallery{position:sticky;top:100px;min-width:0;background:transparent}
+body.atelier-site .product-main-image-trigger{position:relative;display:block;width:100%;aspect-ratio:3/2;margin:0;border:0;background:var(--at-surface);padding:0;border-radius:0;overflow:hidden}
+body.atelier-site #mainImage{width:100%;height:100%;aspect-ratio:3/2;object-fit:contain;clip-path:none;mix-blend-mode:normal;background:transparent;border-radius:0}
+body.atelier-site .product-zoom-hint{position:absolute;right:14px;bottom:14px;min-height:32px;gap:7px;font:500 11px/1.4 var(--at-sans);letter-spacing:0;text-transform:none;background:var(--at-paper);color:var(--at-ink);padding:7px 10px;border:0;border-radius:0;box-shadow:none;backdrop-filter:none}
+body.atelier-site .product-main-image-trigger:is(:hover,:focus-visible) .product-zoom-hint{background:var(--at-white);transform:none}
+body.atelier-site .thumbnail-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+body.atelier-site .thumbnail-button{padding:3px;background:transparent;border:1px solid transparent;border-radius:0}
+body.atelier-site .thumbnail-button:is(.active,:hover,:focus-visible){border-color:var(--at-ink)}
+body.atelier-site .thumbnail-grid img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border:0;border-radius:0;transform:none}
+body.atelier-site .discount-badge-large{top:14px;right:14px;padding:6px 10px;background:var(--at-ink);color:var(--at-paper);border-radius:0;font-size:12px}
+body.atelier-site .product-info{display:block;padding:0;min-width:0;overflow:visible}.product-category{display:none}
+body.atelier-site .product-info h1{font:400 clamp(42px,4.6vw,66px)/1.06 var(--at-display);margin:0 0 18px;letter-spacing:-.025em;text-wrap:balance}
+body.atelier-site .product-rating{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:12px}
+body.atelier-site .product-rating .stars{display:flex;align-items:center;gap:3px;color:var(--at-bronze);font-size:13px}
+body.atelier-site .product-rating .rating-count{font-size:12px;color:var(--at-muted)}
+body.atelier-site .product-price-section{margin:0 0 24px;padding:0;display:flex;align-items:baseline;gap:15px;border:0;font-variant-numeric:tabular-nums}
+body.atelier-site .product-price-section :is(.current-price,.price-ngn,.product-price){font:500 20px/1.5 var(--at-sans);color:var(--at-ink)}
+body.atelier-site .product-price-section :is(.product-price-secondary,.old-price,.product-price-pending){font:400 13px/1.6 var(--at-sans);color:var(--at-muted)}
+body.atelier-site .product-intro{font-size:14px;line-height:1.85;color:var(--at-muted);margin:0 0 28px}
+body.atelier-site .product-options-panel{padding:24px 0;margin:0;border:0;border-top:1px solid var(--at-line);background:transparent;border-radius:0}
+body.atelier-site :is(.color-selection,.size-selection){display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:14px;margin:0 0 22px}
+body.atelier-site :is(.size-selection,.color-selection)>span{display:block;font-size:12px;margin:0}
+body.atelier-site :is(.size-options,.color-options){display:flex;gap:10px;flex-wrap:wrap;width:auto}
+body.atelier-site .color-btn{width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:1px solid var(--at-line);transition:border-color .2s;transform:none}
+body.atelier-site .color-btn.active{outline:1px solid var(--at-ink);outline-offset:3px}
+body.atelier-site .color-btn.active::after{display:none}
+body.atelier-site :is(.size-btn,.size-btn-product){flex:0 0 auto;min-width:48px;min-height:44px;border:1px solid var(--at-line);border-radius:0;background:transparent;color:var(--at-ink);padding:8px 15px;font:500 12px/1.4 var(--at-sans);transition:background .2s,border-color .2s}
+body.atelier-site :is(.size-btn,.size-btn-product):hover{border-color:var(--at-ink)}
+body.atelier-site :is(.size-btn,.size-btn-product).active{background:var(--at-ink);border-color:var(--at-ink);color:var(--at-paper)}
+body.atelier-site .quantity-selector{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:14px;margin:0;font-size:12px}
+body.atelier-site .quantity-selector label{min-width:0;font-size:12px}
+body.atelier-site .quantity-control{display:flex;align-items:center;width:auto;border:1px solid var(--at-line);border-radius:0;background:transparent;overflow:visible}
+body.atelier-site .quantity-control button{flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--at-ink);font:400 16px/1 var(--at-sans)}
+body.atelier-site .quantity-control button:hover{background:var(--at-surface);color:var(--at-ink)}
+body.atelier-site .quantity-control span{flex:none;min-width:38px;padding:0;text-align:center;font:500 13px/1 var(--at-sans);font-variant-numeric:tabular-nums}
+body.atelier-site .commerce-actions{position:static;display:grid;grid-template-columns:1fr 48px;gap:12px;align-items:stretch;background:transparent;padding:0;margin:0;box-shadow:none;border:0}
+body.atelier-site .add-to-cart{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--at-ink);color:var(--at-paper);min-height:52px;border:1px solid var(--at-ink);border-radius:2px;font:500 13px/1.4 var(--at-sans);box-shadow:none}
+body.atelier-site .add-to-cart:hover:not(:disabled){background:#444438;border-color:#444438}
+body.atelier-site .wishlist-btn-product{display:grid;place-items:center;width:48px;height:52px;background:transparent;color:var(--at-ink);border:1px solid var(--at-line);border-radius:2px}
+body.atelier-site .wishlist-btn-product:is(:hover,[aria-pressed=true]){background:var(--at-surface);border-color:var(--at-ink)}
+body.atelier-site .whatsapp-btn-product{display:flex;align-items:center;justify-content:center;gap:9px;margin:8px 0 24px;width:100%;min-height:44px;background:transparent;border:0;color:var(--at-ink);font-size:12px;text-decoration:underline;text-underline-offset:5px;box-shadow:none}
+.product-mobile-summary,.trending-badge-large{display:none}
+body.atelier-site .product-description-panel{padding:0;border-top:1px solid var(--at-line);border-bottom:1px solid var(--at-line)}
+body.atelier-site .product-description-panel summary{cursor:pointer;padding:18px 0;font-size:13px;min-height:52px}
+body.atelier-site .product-description-panel p{font-size:13px;line-height:1.85;color:var(--at-muted);margin:0 0 18px}
+body.atelier-site .product-specs{grid-template-columns:1fr;gap:0;padding:0 0 16px;font-size:13px;background:transparent;border-radius:0;color:var(--at-ink)}
+body.atelier-site .product-specs .spec-item{gap:16px;padding:10px 0;border-color:var(--at-line)}
+body.atelier-site .product-specs .spec-label{font-size:12px;color:var(--at-muted)}
+body.atelier-site .product-specs .spec-value{font-size:12px}
+body.atelier-site .product-meta{display:grid;gap:4px;margin-top:18px;padding:0;border:0;font-size:12px}
+body.atelier-site .product-meta .meta-item{display:flex;gap:10px;align-items:center;min-height:36px;font-size:12px;color:var(--at-muted)}
+body.atelier-site .product-meta .meta-item i{color:var(--at-muted)}
+body.atelier-site .product-meta a:hover{text-decoration:underline;text-underline-offset:4px}
+body.atelier-site .related-products{border-top:1px solid var(--at-line);padding:75px 0 100px;background:transparent}
+body.atelier-site .poster-related-heading{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:35px}
+body.atelier-site .poster-related-heading h2{margin:0;padding:0;font-size:42px;text-align:left}
+body.atelier-site .poster-related-heading h2::after{display:none}
+body.atelier-site .poster-related-heading a{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:12px;white-space:nowrap}
+body.atelier-site .product-image-viewer{z-index:2000}
+body.atelier-site .product-image-viewer-dialog{background:var(--at-paper);border:0;box-shadow:none}
+body.atelier-site .product-image-viewer-dialog>img{background:var(--at-paper)}
+body.atelier-site .product-image-viewer-close{background:var(--at-paper);color:var(--at-ink);box-shadow:none}
+body.atelier-site .product-image-viewer-meta{color:var(--at-muted);font-size:12px}
+body.atelier-site .product-image-viewer-meta a{color:var(--at-ink);text-decoration:underline}
+@media(max-width:900px){body.atelier-site .product-detail-grid{grid-template-columns:1fr;gap:32px}body.atelier-site .product-gallery{position:relative;top:auto}body.atelier-site .product-info{max-width:620px;width:100%;margin-inline:auto}}
+@media(max-width:700px){body.atelier-site .poster-related-heading{gap:16px;align-items:start}body.atelier-site .poster-related-heading h2{font-size:35px}body.atelier-site .poster-related-heading a{font-size:11px}body.atelier-site .product-zoom-hint{right:10px;bottom:10px;font-size:10px}body.atelier-site .piece-masthead{padding-bottom:18px}}
+/* Search is a calm sheet with one task. */
+body.atelier-site .header-search-modal{position:fixed;inset:0;z-index:1400;background:rgba(25,26,22,.4);display:grid;place-items:start center;padding:90px 20px 30px;overflow:auto}
+body.atelier-site .search-modal-content{position:relative;width:min(100%,800px);margin:0;background:var(--at-paper);padding:48px;border-radius:0;box-shadow:none;max-height:none}
+body.atelier-site #closeSearchModal{position:absolute;right:18px;top:12px;width:44px;height:44px;background:transparent;border:0;font-size:28px;color:inherit}.search-modal-heading .eyebrow{display:none}
+body.atelier-site .search-modal-heading h2{font-size:44px;margin:0 0 28px}.search-input-row{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--at-ink)}body.atelier-site #headerSearchInput{flex:1;min-width:0;background:transparent;border:0;padding:16px 0;font-size:16px;box-shadow:none}.search-keyboard-note{font-size:11px;color:var(--at-muted);margin-top:20px}.search-empty-state{padding:35px 0}.search-empty-state .eyebrow{display:none}.search-empty-state strong{font-size:16px}.search-empty-state p{font-size:13px;color:var(--at-muted)}.search-result-item{display:flex;align-items:center;gap:20px;padding:16px 0;border-bottom:1px solid var(--at-line)}.search-result-item img{width:90px;height:85px;object-fit:contain;mix-blend-mode:multiply}.search-result-summary{display:flex;justify-content:space-between;font-size:12px;padding-top:24px}
+/* The custom wordmark closes the page on the same warm reading surface. */
+.atelier-footer{position:relative;display:grid;grid-template-columns:minmax(200px,.7fr) minmax(0,1.3fr);gap:20px 40px;padding:30px var(--at-edge) 18px;background:var(--at-paper);color:var(--at-ink);border-top:1px solid var(--at-line)}
+.atelier-footer .at-link{font-size:12px;min-height:44px}.atelier-footer-care{align-self:start}.atelier-footer-care>p{font-size:13px;line-height:1.5;color:var(--at-muted);margin:0 0 2px}
+.atelier-footer>nav.atelier-footer-links{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:flex-end;align-content:start;gap:0 24px;padding:0}.atelier-footer>nav a{font-size:12px;min-height:44px;display:flex;align-items:center}.atelier-footer a:hover{text-decoration:underline;text-underline-offset:5px}
+.atelier-footer-bottom{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px 24px;border-top:1px solid var(--at-line);padding-top:10px;font-size:11px;color:var(--at-muted)}.atelier-footer-bottom>div{display:flex;gap:24px}.atelier-footer-bottom a{display:inline-flex;align-items:center;min-height:44px}.atelier-footer-bottom>a{gap:10px}.atelier-footer-bottom svg{width:15px;height:15px}
+body.atelier-site .back-to-top{display:none}.atelier-site .skip-link{position:fixed;z-index:3000;top:-100px;left:16px;padding:12px 20px;background:var(--at-ink);color:var(--at-paper)}.atelier-site .skip-link:focus{top:10px}
+@media(max-width:1120px){.atelier-nav,.atelier-account{display:none}.atelier-menu-toggle{display:flex}body.atelier-site #navbar.atelier-header{grid-template-columns:1fr auto;gap:20px}.atelier-tools{gap:12px}.atelier-chapter-copy{width:46%}.atelier-world-fallback{right:0;width:55%}.atelier-story-strip{gap:7%}.atelier-story-art{height:440px}}
+@media(max-width:700px){body.atelier-site #navbar.atelier-header{height:60px;padding-inline:20px}.atelier-brand{font-size:18px;gap:8px}.atelier-brand img{width:21px;height:21px}.atelier-tools{gap:6px}.atelier-tools .atelier-icon{display:none}.atelier-tools .atelier-bag{font-size:11px}.atelier-menu-toggle{width:36px}.atelier-world-stage{top:60px;height:calc(100svh - 60px)}.atelier-chapters{margin-top:calc(-100svh + 60px)}.atelier-chapter{height:calc(110svh - 60px);min-height:780px;display:block;padding:52px var(--at-edge) 90px}.atelier-chapter-copy{width:100%;max-width:100%}body.atelier-site .atelier-chapter h1{font-size:clamp(47px,12vw,64px);margin-bottom:20px}body.atelier-site .atelier-chapter h2{font-size:66px}.atelier-chapter-copy>p{font-size:13px;line-height:1.7;max-width:320px;margin-bottom:22px}.atelier-chapter-copy>p.atelier-chapter-tagline{font-size:23px;margin-bottom:14px}.atelier-chapter .at-button{min-height:44px;font-size:12px;padding:12px 18px}.atelier-chapter .at-scroll{margin-top:17px;font-size:10px}.atelier-world-fallback{top:auto;bottom:5%;right:0;width:100%;height:49%}.atelier-story-controls{bottom:16px;transform:translateY(-16px);padding-inline:22px}.atelier-story-controls nav{gap:15px}.atelier-story-controls a,.atelier-story-controls button{font-size:10px}.atelier-story-controls button{max-width:60px;text-align:right;line-height:1.5}.atelier-collection{padding-block:70px}.atelier-section-heading{align-items:start;flex-direction:column;gap:16px;margin-bottom:30px}.atelier-section-heading p{font-size:12px}.atelier-section-heading p br{display:none}body.atelier-site .modern-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px}body.atelier-site .modern-piece-meta{display:block;padding-top:16px}body.atelier-site .modern-piece-meta h3{font-size:25px}.modern-piece-meta p{font-size:10px}body.atelier-site .modern-piece-price{text-align:left;margin-top:10px;font-size:12px}.modern-piece-price small{display:inline;margin-left:8px;font-size:10px}body.atelier-site .modern-piece-save{width:32px;height:32px;right:8px;top:8px}.modern-piece-save svg{width:16px;height:16px}body.atelier-site .modern-piece-arrow{right:5px;bottom:5px;width:28px;height:28px}body.atelier-site .modern-piece-action{font-size:11px;gap:6px}.atelier-story-strip{grid-template-columns:1fr;gap:32px;padding-block:10px 70px}.atelier-story-art{height:350px}.atelier-story-strip h2{font-size:44px}.atelier-story-strip p{font-size:14px}.atelier-footer{grid-template-columns:1fr;gap:16px;padding:26px var(--at-edge) 16px}.atelier-footer>nav.atelier-footer-links{justify-content:flex-start;gap:0 22px}.atelier-footer-bottom{display:grid;grid-template-columns:1fr auto;gap:0 16px;font-size:11px}.atelier-footer-bottom>a{grid-column:1/-1;justify-self:start}.atelier-footer-bottom>div{gap:16px}body.atelier-site .poster-catalog-hero{padding-top:44px;padding-bottom:30px}body.atelier-site .poster-catalog-hero h1{font-size:48px}.modern-filter-fields{grid-template-columns:1fr;gap:25px}.modern-catalog-tools,.modern-catalog-controls{gap:12px;font-size:11px}.modern-select-label select{max-width:150px}.modern-select-label{gap:5px}body.atelier-site .product-detail-grid{grid-template-columns:1fr;gap:30px}body.atelier-site .product-gallery{position:relative;top:auto}body.atelier-site .product-section{padding-top:22px}body.atelier-site .product-info h1{font-size:48px}body.atelier-site .product-info{padding:0}body.atelier-site .related-products{padding-block:50px}.poster-related-heading h2{font-size:35px}.poster-related-heading a{font-size:11px}body.atelier-site .search-modal-content{padding:48px 22px 24px}body.atelier-site .header-search-modal{padding:70px 12px 20px}.search-modal-heading h2{font-size:36px!important}}
+.atelier-ambient{position:fixed;inset:68px 0 0;pointer-events:none;z-index:0;overflow:hidden}.atelier-ambient>img{position:absolute;right:-70px;top:25%;width:280px;opacity:.05}.atelier-ambient[data-renderer=ready]>img{visibility:hidden}.atelier-ambient canvas{display:block;width:100%;height:100%}.atelier-site:has(.atelier-ambient)>main{position:relative;z-index:1}
+.atelier-ambient>img.atelier-ambient-linework{left:-110px;right:auto;top:50%;width:320px;opacity:.08}
+.at-symbol-loader,.product-loading-mark{animation:atelier-breathe 1.2s ease-in-out infinite alternate!important;object-fit:contain}.at-symbol-loader{display:inline-block!important;width:22px;height:22px;vertical-align:middle}.product-loading-lockup{display:grid;place-items:center;gap:12px}.product-loading-name{font:400 20px/1 var(--at-display)}.product-loading-track{display:none}
+body.atelier-site:is(.page-login,.page-signup,.page-reset-password,.page-verify-signup,.page-auth-callback,.page-cart,.page-checkout,.page-dashboard) .atelier-footer{display:block;padding-block:24px}
+body.atelier-site:is(.page-login,.page-signup,.page-reset-password,.page-verify-signup,.page-auth-callback,.page-cart,.page-checkout,.page-dashboard) .atelier-footer .atelier-footer-care{display:none}
+body.atelier-site:is(.page-login,.page-signup,.page-reset-password,.page-verify-signup,.page-auth-callback,.page-cart,.page-checkout,.page-dashboard) .atelier-footer-links{justify-content:flex-start;margin-bottom:12px}
+body.atelier-site .product-culture-source{display:inline-block;font-size:12px;text-decoration:underline;text-underline-offset:4px;margin-bottom:15px}
+@media(max-width:900px) and (min-width:701px){.atelier-chapter{display:block;padding-top:45px;min-height:calc(100svh - 68px)}.atelier-chapter-copy{width:100%;max-width:520px}.atelier-chapter-copy>p{max-width:440px;margin-bottom:18px}.atelier-chapter .at-scroll{margin-top:16px}body.atelier-site .atelier-chapter h1{font-size:64px;margin-bottom:20px}body.atelier-site .atelier-chapter h2{font-size:70px}.atelier-world-fallback{top:auto;bottom:1%;width:85%;height:52%}}
+@media(max-width:700px){.atelier-brand{font-size:18px}.atelier-story-controls button{max-width:none;white-space:nowrap}.atelier-ambient{top:60px}.atelier-ambient>img{width:190px}}
+@media(prefers-reduced-motion:reduce){.atelier-site *, .atelier-site *::before,.atelier-site *::after{scroll-behavior:auto}.atelier-loading img,.at-symbol-loader,.product-loading-mark{animation:none!important}.atelier-site .modern-piece-image img,.atelier-site .at-button,.atelier-site .at-link svg{transition:none}.atelier-site .modern-piece:hover .modern-piece-image img{transform:scale(1.06)}}

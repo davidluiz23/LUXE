@@ -1,0 +1,229 @@
+[
+  {
+    "id": "modern_ceiling_lamp_01",
+    "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+    "license": "https://polyhaven.com/license",
+    "format": "gltf",
+    "size": 436065,
+    "triangles": 5602,
+    "materials": 3,
+    "main": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+    "include": {
+      "textures/modern_ceiling_lamp_01_arm_1k.jpg": {
+        "size": 124022,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_arm_1k.jpg",
+        "md5": "6667aa4091a273a041715dccd3b83bc8"
+      },
+      "textures/modern_ceiling_lamp_01_diff_1k.jpg": {
+        "size": 79705,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_diff_1k.jpg",
+        "md5": "7197acc141761c4c417023b9fb58db95"
+      },
+      "modern_ceiling_lamp_01.bin": {
+        "size": 146828,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+        "md5": "48b86e7e6db78e6d3dfd85b765c3ab68"
+      },
+      "textures/modern_ceiling_lamp_01_nor_gl_1k.jpg": {
+        "size": 79333,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+        "md5": "f3ebd90aa565968ce1faf25a03b1f912"
+      }
+    },
+    "meshCount": 1,
+    "bounds": [
+      {
+        "min": [
+          -0.21579641103744507,
+          0.22109216451644897,
+          -0.2143276482820511
+        ],
+        "max": [
+          0.21585291624069214,
+          0.5282803177833557,
+          0.2173331081867218
+        ]
+      },
+      {
+        "min": [
+          -0.14733590185642242,
+          0.4579848647117615,
+          -0.1458652913570404
+        ],
+        "max": [
+          0.1473923921585083,
+          1.1726436614990234,
+          0.14887076616287231
+        ]
+      },
+      {
+        "min": [
+          -0.0355304516851902,
+          0.37690940499305725,
+          -0.034056030213832855
+        ],
+        "max": [
+          0.03558715060353279,
+          0.462555468082428,
+          0.03706158325076103
+        ]
+      }
+    ],
+    "downloaded": "D:\\ALKEBULAN-final\\asset-research\\modern_ceiling_lamp_01",
+    "author": "James Ray Cock",
+    "licenseName": "CC0 1.0 Universal",
+    "canonicalLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verification": [
+      {
+        "file": "textures/modern_ceiling_lamp_01_arm_1k.jpg",
+        "bytes": 124022,
+        "md5": "6667aa4091a273a041715dccd3b83bc8",
+        "matches": true
+      },
+      {
+        "file": "textures/modern_ceiling_lamp_01_diff_1k.jpg",
+        "bytes": 79705,
+        "md5": "7197acc141761c4c417023b9fb58db95",
+        "matches": true
+      },
+      {
+        "file": "modern_ceiling_lamp_01.bin",
+        "bytes": 146828,
+        "md5": "48b86e7e6db78e6d3dfd85b765c3ab68",
+        "matches": true
+      },
+      {
+        "file": "textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+        "bytes": 79333,
+        "md5": "f3ebd90aa565968ce1faf25a03b1f912",
+        "matches": true
+      }
+    ]
+  },
+  {
+    "id": "desk_lamp_arm_01",
+    "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "license": "https://polyhaven.com/license",
+    "format": "gltf",
+    "size": 2875984,
+    "triangles": 24102,
+    "materials": 2,
+    "main": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/desk_lamp_arm_01/desk_lamp_arm_01_1k.gltf",
+    "include": {
+      "textures/desk_lamp_arm_01_nor_gl_1k.jpg": {
+        "size": 651826,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_nor_gl_1k.jpg",
+        "md5": "5aabbfe920ea6726d5299be7d6224551"
+      },
+      "textures/desk_lamp_arm_01_arm_1k.jpg": {
+        "size": 780379,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_arm_1k.jpg",
+        "md5": "0b887af80f561216baa3da94d001d51a"
+      },
+      "textures/desk_lamp_arm_01_diff_1k.jpg": {
+        "size": 702522,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_diff_1k.jpg",
+        "md5": "a5c1bf5465da39ca6ca9039dd4e3fd66"
+      },
+      "desk_lamp_arm_01.bin": {
+        "size": 736804,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/desk_lamp_arm_01/desk_lamp_arm_01.bin",
+        "md5": "29ffa5bb6bee35b066e46073124fee1a"
+      }
+    },
+    "meshCount": 1,
+    "bounds": [
+      {
+        "min": [
+          -0.11847317218780518,
+          -0.08799377083778381,
+          -0.29663750529289246
+        ],
+        "max": [
+          0.08325615525245667,
+          0.8046169281005859,
+          0.3172350823879242
+        ]
+      },
+      {
+        "min": [
+          -0.03705751523375511,
+          0.6487915515899658,
+          -0.21220247447490692
+        ],
+        "max": [
+          0.027660036459565163,
+          0.7424256801605225,
+          -0.1412101536989212
+        ]
+      }
+    ],
+    "author": "Kuutti Siitonen (modeling/texturing); Yann Kervran (rigging)",
+    "licenseName": "CC0 1.0 Universal",
+    "canonicalLicense": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "metal_stool_01",
+    "source": "https://polyhaven.com/a/metal_stool_01",
+    "license": "https://polyhaven.com/license",
+    "format": "gltf",
+    "size": 2286960,
+    "triangles": 8334,
+    "materials": 1,
+    "main": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_stool_01/metal_stool_01_1k.gltf",
+    "include": {
+      "textures/metal_stool_01_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_stool_01/metal_stool_01_nor_gl_1k.jpg",
+        "md5": "dc2e7a5284195b3ea4d2a793b03142c5",
+        "size": 667394
+      },
+      "textures/metal_stool_01_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_stool_01/metal_stool_01_diff_1k.jpg",
+        "md5": "aac1762c55431dc1352bd6f5cb0f0bee",
+        "size": 617390
+      },
+      "textures/metal_stool_01_arm_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_stool_01/metal_stool_01_arm_1k.jpg",
+        "md5": "4b990b2caddcd4bb958fd3e91b2fc786",
+        "size": 783046
+      },
+      "metal_stool_01.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_stool_01/metal_stool_01.bin",
+        "md5": "5e6178cf61b8f10a733a28d8f57bbb99",
+        "size": 216340
+      }
+    },
+    "meshCount": 1,
+    "bounds": [
+      {
+        "min": [
+          -0.17599546909332275,
+          1.8831517081707716e-05,
+          -0.17733439803123474
+        ],
+        "max": [
+          0.17599543929100037,
+          0.882793128490448,
+          0.17723581194877625
+        ]
+      }
+    ],
+    "author": "Ulan Cabanilla",
+    "licenseName": "CC0 1.0 Universal",
+    "canonicalLicense": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "studio_small_06",
+    "author": "Greg Zaal",
+    "source": "https://polyhaven.com/a/studio_small_06",
+    "license": "https://polyhaven.com/license",
+    "licenseName": "CC0 1.0 Universal",
+    "canonicalLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_06_1k.hdr",
+    "localPath": "D:\\ALKEBULAN-final\\asset-research\\studio_small_06_1k.hdr",
+    "size": 1695535,
+    "md5": "bdc9cd0c6120c3487f2dc0f21cf7ac4d",
+    "expectedMd5": "bdc9cd0c6120c3487f2dc0f21cf7ac4d",
+    "header": "#?RADIANCE\nFORMAT=32-bit_rle_rgbe\n\n-Y 512 +X 1024\n\u0002\u0002\u0004\u0000\baa```___\ufffd^\b]]]\\\\\\[[\ufffdZ\u0004[[ZZ\ufffd[\ufffd\\\ufffd]\ufffd^\ufffd_\ufffd`\ufffd_\ufffd^\ufffd]\ufffd\\\u0002\ufffd\ufffd\ufffd\ufffd\u000e\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0018\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0004\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+  }
+]

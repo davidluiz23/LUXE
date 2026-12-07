@@ -719,7 +719,7 @@ html.alkebulan-site .cart-section .container > .section-title { margin-bottom: c
 html.alkebulan-site .cart-grid { grid-template-columns: minmax(0, 1fr) minmax(320px, 390px); gap: clamp(36px, 6vw, 88px); align-items: start; }
 html.alkebulan-site .cart-items { padding: 0; background: transparent; border-block: 1px solid var(--alk-line); border-radius: 0; box-shadow: none; }
 html.alkebulan-site .cart-item { gap: 24px; padding: 22px 0; border-color: var(--alk-line); }
-html.alkebulan-site .cart-item img { width: 128px; height: 156px; border-radius: 0; }
+html.alkebulan-site .cart-item img { width: 128px; height: 156px; border-radius: 8px; object-fit: contain !important; object-position: center !important; background: var(--modern-surface, #e8e7dd); }
 html.alkebulan-site .cart-item-info h4 { max-width: 430px; font-family: var(--alk-serif); font-size: 1.24rem; font-weight: 500; line-height: 1.25; }
 html.alkebulan-site .cart-item-info .item-price { color: var(--alk-muted); font-size: .65rem; }
 html.alkebulan-site .quantity-controls { gap: 0; border: 1px solid var(--alk-line); }

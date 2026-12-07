@@ -656,7 +656,7 @@ function renderOrderSuccess(order, chatUrl, chatOpened) {
 function setButtonState(button, disabled, label) {
   if (!button) return;
   button.disabled = disabled;
-  button.innerHTML = disabled ? `<i class="fas fa-spinner fa-spin"></i> ${label}` : label;
+  button.innerHTML = disabled ? `<img class="at-symbol-loader" src="assets/brand/alkebulan-mark.svg" alt="" width="22" height="22"> ${label}` : label;
 }
 function showCheckoutError(message, field = null) {
   document.querySelector(".checkout-error")?.remove();

@@ -1,6 +1,9 @@
 [
   {
     "key": "ijele",
+    "culture": "In southeastern Nigeria, Ijele brings communities together through a towering masquerade of coloured cloth and figures drawn from everyday life. A living expression of shared memory and artistry.",
+    "sourceTitle": "Ijele at UNESCO",
+    "sourceUrl": "https://ich.unesco.org/en/RL/ijele-masquerade-00194",
     "name": "Ijele",
     "image": "assets/products/ijele.jpg",
     "tagline": "Presence, in every detail.",
@@ -11,6 +14,9 @@
   },
   {
     "key": "durbar",
+    "culture": "Kano's Durbar is a celebration of horsemanship and community. Its processions bring together weaving, dyeing, embroidery, leatherwork and drumming, with skills passed from one generation to the next.",
+    "sourceTitle": "Durbar at UNESCO",
+    "sourceUrl": "https://ich.unesco.org/en/RL/durbar-in-kano-01895",
     "name": "Durbar",
     "image": "assets/products/durbar.jpg",
     "tagline": "Made to take up space.",
@@ -21,6 +27,9 @@
   },
   {
     "key": "dun-dun",
+    "culture": "The Yoruba dùndún is a talking drum. Pressure on its tension cords changes the pitch, allowing its rhythms to echo the tones of speech. Rhythm becomes a conversation.",
+    "sourceTitle": "Talking drums at the Smithsonian",
+    "sourceUrl": "https://www.si.edu/object/talking-drum%3Aacm_2003.0032.0362",
     "name": "Dùn Dùn",
     "image": "assets/products/dun-dun.jpg",
     "tagline": "Move to your own rhythm.",

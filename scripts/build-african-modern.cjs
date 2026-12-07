@@ -33,10 +33,16 @@ for(const name of fs.readdirSync(frontend).filter(n=>n.endsWith('.html')&&n!=='a
   }
   html=html.replace(/<!-- intended-preview:start -->[\s\S]*?<!-- intended-preview:end -->/g,'');
   if(/<footer\b/.test(html))html=html.replace(/<footer\b[\s\S]*?<\/footer>/,footer);else html=html.replace('</body>',footer+'\n</body>');
-  html=html.replace(/<link\b[^>]*href=["'](?:css\/(?:home|world|art-direction|atelier|editorial-commerce|house-photography|streetwear|culture|living-canvas|african-modern|african-modern-home|african-modern-catalog)|js\/(?:world|culture|living-canvas|african-modern)\/experience)\.css[^"']*["'][^>]*>/g,'');
-  html=html.replace(/<script\b[^>]*src=["']js\/(?:home-stage|heritage-scene|art-direction|atelier|culture-field|animation|(?:world|culture|living-canvas|african-modern)\/experience)\.js[^"']*["'][^>]*>\s*<\/script>/g,'');
+  html=html.replace(/<link\b[^>]*href=["'](?:css\/(?:home|world|art-direction|atelier|editorial-commerce|house-photography|streetwear|culture|living-canvas|luxury|storefront|african-modern|african-modern-home|african-modern-catalog)|js\/(?:world|culture|living-canvas|african-modern)\/experience)\.css[^"']*["'][^>]*>/g,'');
+  html=html.replace(/<link\b[^>]*id=["']alkebulanLuxuryStyles["'][^>]*>/g,'');
+  html=html.replace(/<script\b[^>]*id=["']alkebulanLuxuryUi["'][^>]*>\s*<\/script>/g,'');
+  html=html.replace(/<script\b[^>]*src=["']js\/(?:luxury-ui|home-stage|heritage-scene|art-direction|atelier|culture-field|animation|(?:world|culture|living-canvas|african-modern)\/experience)\.js[^"']*["'][^>]*>\s*<\/script>/g,'');
   html=html.replace(/<link\b[^>]*href="assets\/fonts\/barlow-condensed-600-latin\.woff2"[^>]*>/g,'');
-  html=html.replace('</head>','<link rel="stylesheet" href="js/african-modern/experience.css" />\n<link rel="stylesheet" href="css/african-modern.css" />\n<link rel="stylesheet" href="css/african-modern-home.css" />\n<link rel="stylesheet" href="css/african-modern-catalog.css" />\n<script type="module" src="js/african-modern/experience.js"></script>\n</head>');
+  const needsCatalog = ['shop.html','men.html','women.html','index.html'].includes(name);
+  // Heritage shares the original story, manifesto and care layouts.
+  const needsStory = ['index.html','about.html'].includes(name);
+  const modernStyles = '<link rel="stylesheet" href="css/african-modern.css" />' + (needsStory ? '\n<link rel="stylesheet" href="css/african-modern-home.css" />' : '') + (needsCatalog ? '\n<link rel="stylesheet" href="css/african-modern-catalog.css" />' : '');
+  html=html.replace('</head>', modernStyles + '\n</head>');
   html=html.replace(/<script\b[^>]*src="js\/(?:catalog-ui|collection-designs)\.js[^" ]*"[^>]*>\s*<\/script>\s*/g,'');
   html=html.replace(/(<script\b[^>]*src="js\/products\.js[^" ]*"[^>]*>)/,'<script src="js/collection-designs.js"></script>\n    <script src="js/catalog-ui.js"></script>\n    $1');
   if(name==='index.html')html=html.replace(/<title>[\s\S]*?<\/title>/,'<title>ALKEBULAN | African expression.</title>');

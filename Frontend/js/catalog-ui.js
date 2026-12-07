@@ -64,13 +64,13 @@
         ${published ? `<button class="modern-piece-save" type="button" data-save-piece data-id="${id}" aria-label="Save ${name} to wishlist" aria-pressed="false">${window.LuxeIcons.svg('heart')}</button>` : ''}
       </div>
       <div class="modern-piece-meta">
-        <div><h3><a href="${href}">${name}</a></h3><p>${escape(product.subcategory || 'Graphic tee')}</p></div>
+        <div><h3><a href="${href}">${name}</a></h3><p>${escape(originals[key] ? 'Graphic tee' : product.subcategory || 'Graphic tee')}</p></div>
         <div class="modern-piece-price">${published ? price(product) : `<span>${product.pending ? 'Loading price…' : window.LuxeCatalogStatus?.state === 'unavailable' ? 'Price unavailable' : 'Not released'}</span>`}</div>
       </div>
       <div class="modern-piece-bottom">${review}
-        ${!published ? '<button class="modern-piece-action" type="button" disabled>Add to cart <span aria-hidden="true">+</span></button>' : soldOut ? '<button class="modern-piece-action" type="button" disabled>Sold out</button>' : options
-          ? `<a class="modern-piece-action" href="${href}" aria-label="Choose options for ${name}">Choose options <span aria-hidden="true">&#8599;</span></a>`
-          : `<button class="modern-piece-action" type="button" data-add-piece data-id="${id}" aria-label="Add ${name} to cart">Add to cart <span aria-hidden="true">+</span></button>`}
+        ${!published ? `<a class="modern-piece-action" href="${href}" aria-label="View ${name}">View piece ${window.LuxeIcons.svg('arrowUpRight')}</a>` : soldOut ? '<button class="modern-piece-action" type="button" disabled>Sold out</button>' : options
+          ? `<a class="modern-piece-action" href="${href}" aria-label="Choose options for ${name}">Choose options ${window.LuxeIcons.svg('arrowUpRight')}</a>`
+          : `<button class="modern-piece-action" type="button" data-add-piece data-id="${id}" aria-label="Add ${name} to cart">Add to cart ${window.LuxeIcons.svg('bag')}</button>`}
       </div>
     </article>`;
   }

@@ -3,6 +3,11 @@ html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-catalog-gr
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-catalog-grid > .sr-only { position:absolute; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-catalog-grid > .modern-catalog-empty { grid-column:1/-1; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-shop-piece { display:flex; flex-direction:column; background:transparent; }
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-image { display:block; position:relative; overflow:hidden; }
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-arrow { position:absolute; bottom:14px; right:14px; display:grid; place-items:center; width:40px; height:40px; background:var(--modern-paper); border-radius:50%; color:var(--modern-ink); box-shadow:0 4px 12px rgba(32,33,29,.1); z-index:2; transition:transform .25s ease,background .2s ease; }
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece:hover .modern-piece-arrow { transform:scale(1.08) translate(1px,-1px); }
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-arrow :is(svg,.luxe-svg-icon,.nav-svg-icon) { display:block; width:18px; height:18px; max-width:18px; max-height:18px; stroke-width:1.5; }
+html.alkebulan-site body.african-modern-site:not(.page-admin) .luxe-svg-icon { display:inline-block; width:1em; height:1em; vertical-align:-.125em; flex-shrink:0; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-media { position:relative; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-loading { display:none; position:absolute; inset:0; pointer-events:none; background:var(--modern-surface); border-radius:calc(var(--modern-radius-card) - var(--modern-card-inset)); }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .is-image-loading .modern-piece-loading { display:grid; place-items:center; }
@@ -19,7 +24,26 @@ html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-revi
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-action { display:flex; align-items:center; justify-content:space-between; gap:16px; width:100%; min-height:48px; padding:10px 0; border:0; border-top:1px solid var(--modern-line); border-radius:0 !important; background:transparent; color:var(--modern-ink); font:500 13px/1.5 var(--font-body); text-decoration:none; cursor:pointer; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-action > span { font-size:21px; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-action:disabled { color:var(--modern-muted); cursor:default; }
-html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-shop-piece[data-custom-photo=true] .modern-piece-image img { position:static; width:100%; height:100%; object-fit:contain; clip-path:none; transform:none; }
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-image img,
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-shop-piece .modern-piece-image img {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  display: block !important;
+  clip-path: none !important;
+  -webkit-clip-path: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  transform: none;
+  transition: transform 0.4s ease;
+}
+html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece:hover .modern-piece-image img {
+  transform: scale(1.04);
+}
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-shop-piece.is-image-loading .modern-piece-image { background:var(--modern-surface); }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-skeleton .modern-piece-image { display:grid; place-items:center; }
 html.alkebulan-site body.african-modern-site:not(.page-admin) .modern-piece-skeleton .modern-piece-meta { height:146px; }

@@ -40,7 +40,7 @@ test('overview uses complete database totals, changes ranges, and never reports 
   } finally { await context.close(); }
 });
 
-test('an admin can add, reorder, remove and publish images that appear on the storefront', async () => {
+test('an admin can save and reload the image library without replacing the curated gallery', async () => {
   const { page, context, errors } = await fixture.openPage('admin.html', { width: 1440, state: admin });
   try {
     await page.waitForSelector('#adminLayout.visible');
@@ -66,37 +66,37 @@ test('an admin can add, reorder, remove and publish images that appear on the st
     await page.setViewportSize({ width: 390, height: 900 });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     await page.click('#saveStorefront');
-    await page.waitForFunction(() => document.querySelector('#storefrontStatus').textContent.startsWith('Images saved.'));
+    await page.waitForFunction(() => document.querySelector('#storefrontStatus').textContent.startsWith('Image library saved.'));
     const saved = await page.evaluate(() => window.__requests.find(request => request.rpc === 'admin_save_storefront_content_v1').args);
     assert.equal(saved.p_expected_revision, 1);
     assert.equal(saved.p_content.slides[0].title, 'New season');
     assert.equal(saved.p_content.slides[0].productId, 1001);
     assert.equal(saved.p_content.slides.some(slide => slide.id === 'dun-dun'), false);
+    await page.click('#reloadStorefront');
+    await page.waitForFunction(() => document.querySelector('#content-slides-0-title').value === 'New season');
+    assert.equal(await page.locator('.admin-slide-editor').count(), 3);
+    assert.equal(await page.inputValue('#content-collections-women-focusY'), '72');
     await page.goto(fixture.base + '/index.html');
-    await page.waitForFunction(() => document.querySelector('#culturePieceName').textContent === 'New season');
-    assert.equal(await page.locator('#cultureStage [data-piece-link]').getAttribute('href'), 'product.html?id=1001');
-    assert.equal(await page.locator('#cultureShirt').getAttribute('src'), 'https://images.example.com/new-tee.jpg');
-    assert.equal(await page.locator('.culture-piece-select button').count(), 3);
+    await page.waitForFunction(() => window.LuxeCatalogStatus?.state === 'ready');
+    assert.equal(await page.locator('[data-world-chapter]').count(), 4);
+    assert.equal(await page.locator('#ijele .atelier-world-fallback img').getAttribute('src'), 'assets/products/ijele.jpg');
+    assert.equal(await page.locator('#ijele [data-world-product]').getAttribute('href'), 'product.html?id=1001');
     for (const kind of ['men', 'women']) {
       await page.goto(fixture.base + '/' + kind + '.html');
       const hero = page.locator('.poster-catalog-hero');
-      const image = hero.locator('.poster-catalog-art img');
-      await page.waitForFunction(() => document.querySelector('.poster-catalog-art img').src.includes('images.example.com'));
-      assert.equal(await image.getAttribute('src'), `https://images.example.com/${kind}.jpg`);
+      await page.waitForFunction(() => window.LuxeCatalogStatus?.state === 'ready');
       assert.equal(await hero.evaluate(element => getComputedStyle(element).backgroundImage), 'none');
-      assert.equal(await hero.locator('img').count(), 1);
-      if (kind === 'women') assert.match(await image.evaluate(element => element.style.objectPosition), /72%/);
-      // Refreshes load the published cache before the service responds. Neither
-      // application may append a banner or restore the previous background.
+      assert.equal(await hero.locator('img').count(), 0);
+      // Saved legacy artwork must not restore the removed collection banners.
       await page.reload();
-      await page.waitForFunction(() => document.querySelector('.poster-catalog-art img').src.includes('images.example.com'));
+      await page.waitForFunction(() => window.LuxeCatalogStatus?.state === 'ready');
       await page.evaluate(async () => {
         await window.LuxeSiteContent.load();
         window.LuxeSiteContent.applyImages();
         window.dispatchEvent(new CustomEvent('luxe:catalog-status'));
       });
-      assert.equal(await image.getAttribute('src'), `https://images.example.com/${kind}.jpg`);
-      assert.equal(await hero.locator('img').count(), 1);
+      assert.equal(await hero.locator('img').count(), 0);
+      assert.ok(await page.locator('.modern-piece-image img').count() > 0);
       assert.equal(await hero.evaluate(element => getComputedStyle(element).backgroundImage), 'none');
       assert.equal(await page.locator('.category-campaign, .category-hero').count(), 0);
     }
@@ -134,11 +134,11 @@ test('failed uploads and saves preserve drafts, conflicts require a fresh revisi
     assert.equal(await page.locator('[data-slide-action="remove"]').isDisabled(), true);
     await page.evaluate(() => { window.__failContentSave = null; });
     await page.click('#saveStorefront');
-    await page.waitForFunction(() => document.querySelector('#storefrontStatus').textContent.startsWith('Images saved.'));
-    await page.goto(fixture.base + '/index.html');
-    await page.waitForFunction(() => document.querySelector('#culturePieceName').textContent === 'Changed title');
-    assert.equal(await page.locator('.culture-piece-select button').count(), 1);
-    assert.equal(await page.locator('.culture-piece-select button').getAttribute('aria-pressed'), 'true');
+    await page.waitForFunction(() => document.querySelector('#storefrontStatus').textContent.startsWith('Image library saved.'));
+    await page.click('#reloadStorefront');
+    await page.waitForFunction(() => document.querySelectorAll('.admin-slide-editor').length === 1);
+    assert.equal(await page.inputValue('#content-slides-0-title'), 'Changed title');
+    assert.equal(await page.inputValue('#content-slides-0-image'), 'https://images.example.com/upload.jpg');
     assert.deepEqual(errors, []);
   } finally { await context.close(); }
 });

@@ -169,16 +169,15 @@ function renderProductDetails(product, { pending = false } = {}) {
     `).join('');
 
     // Generate size options HTML
-    const sizesHtml = sizes.map((size, index) => `
-        <button class="size-btn-product${index === 0 ? ' active' : ''}" type="button" data-size="${escapeProductHtml(size)}" aria-pressed="${index === 0}">${escapeProductHtml(size)}</button>
+    const sizesHtml = sizes.map(size => `
+        <button class="size-btn-product" type="button" data-size="${escapeProductHtml(size)}" aria-pressed="false">${escapeProductHtml(size)}</button>
     `).join('');
 
     // Generate specs HTML
     const specsHtml = `
         ${product.category ? `<div class="spec-item"><span class="spec-label">Category</span><span class="spec-value">${escapeProductHtml(product.category)}</span></div>` : ''}
-        <div class="spec-item"><span class="spec-label">Subcategory</span><span class="spec-value">${escapeProductHtml(product.subcategory || 'Collection')}</span></div>
-        <div class="spec-item"><span class="spec-label">Brand</span><span class="spec-value">${escapeProductHtml(product.brand || window.LuxeBrand?.name || 'ALKEBULAN')}</span></div>
-        ${rating > 0 ? `<div class="spec-item"><span class="spec-label">Rating</span><span class="spec-value">${rating.toFixed(1)} / 5</span></div>` : ''}
+        <div class="spec-item"><span class="spec-label">Style</span><span class="spec-value">${escapeProductHtml(product.subcategory || 'Graphic tee')}</span></div>
+        ${published ? `<div class="spec-item"><span class="spec-label">Reference</span><span class="spec-value">${window.LuxeBrand?.skuPrefix || 'ALK'}-${String(product.id).padStart(4, '0')}</span></div>` : ''}
     `;
 
     const galleryImages = [product.image, product.hoverImage, ...(product.hoverImages || [])]
@@ -201,7 +200,7 @@ function renderProductDetails(product, { pending = false } = {}) {
         : 0;
 
     container.innerHTML = `
-        <div class="piece-masthead"><a href="shop.html"><span aria-hidden="true">←</span> The collection</a><span>ALKEBULAN / SELECTED PIECE</span></div>
+        <div class="piece-masthead"><a href="shop.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12H4m6-6-6 6 6 6"/></svg> The collection</a></div>
         <div class="product-detail-grid">
             <!-- Product Gallery -->
             <div class="product-gallery">
@@ -215,7 +214,6 @@ function renderProductDetails(product, { pending = false } = {}) {
                     <span class="product-zoom-hint"><i class="fas fa-expand" aria-hidden="true"></i> View original</span>
                 </button>
                 ${discountPercent > 0 ? `<span class="discount-badge-large">${discountPercent}% OFF</span>` : ''}
-                ${product.trending ? `<span class="trending-badge-large"><i class="fas fa-fire"></i> Trending now</span>` : ''}
                 <div class="thumbnail-grid" ${galleryImages.length < 2 ? 'hidden' : ''}>
                     ${thumbnailsHtml}
                 </div>
@@ -226,7 +224,7 @@ function renderProductDetails(product, { pending = false } = {}) {
                 <span class="product-category">${escapeProductHtml(product.brand || 'ALKEBULAN')} / ${escapeProductHtml(product.subcategory || 'Graphic tee')}</span>
                 <h1>${escapeProductHtml(product.name)}</h1>
                 
-                ${rating > 0 ? `<div class="product-rating" aria-label="Rated ${rating.toFixed(1)} out of 5">
+                ${rating > 0 && Number(product.reviewCount) > 0 ? `<div class="product-rating" aria-label="Rated ${rating.toFixed(1)} out of 5">
                     <span class="stars" aria-hidden="true">${starsHtml}</span>
                     <span class="rating-count">${product.reviewCount !== null && product.reviewCount !== undefined
                         ? `${Math.max(0, Number(product.reviewCount) || 0)} review${Number(product.reviewCount) === 1 ? '' : 's'}`
@@ -252,7 +250,7 @@ function renderProductDetails(product, { pending = false } = {}) {
 
                     ${sizes.length ? `<!-- Size Selection -->
                     <div class="size-selection" role="group" aria-labelledby="productSizeLabel">
-                        <span id="productSizeLabel">Size:</span>
+                        <span id="productSizeLabel">Choose your size</span>
                         <div class="size-options">
                             ${sizesHtml}
                         </div>
@@ -270,7 +268,7 @@ function renderProductDetails(product, { pending = false } = {}) {
                 </section>
 
                 <!-- ADD TO CART & WHATSAPP -->
-                <div class="commerce-actions">
+                <div class="commerce-actions" ${published ? '' : 'hidden'}>
                     <div class="product-mobile-summary" aria-hidden="true"><span>${escapeProductHtml(product.name)}</span><strong>${published ? escapeProductHtml(detailMoney(product).ngn || detailMoney(product).usd) : 'Not released'}</strong></div>
                     <button type="button" class="add-to-cart" id="productAddToCart" ${!isAvailable ? 'disabled aria-disabled="true"' : ''}>
                         <i class="fas fa-shopping-bag" aria-hidden="true"></i> ${published && !isAvailable ? 'Sold out' : 'Add to cart'}
@@ -279,7 +277,7 @@ function renderProductDetails(product, { pending = false } = {}) {
                         <i class="fas fa-heart" aria-hidden="true"></i>
                     </button>
                 </div>
-                <button type="button" class="whatsapp-btn-product" id="productWhatsAppOrder" ${!isAvailable ? 'disabled aria-disabled="true"' : ''}>
+                <button type="button" class="whatsapp-btn-product" id="productWhatsAppOrder" ${published ? '' : 'hidden'} ${!isAvailable ? 'disabled aria-disabled="true"' : ''}>
                     <i class="fab fa-whatsapp" aria-hidden="true"></i> Order via WhatsApp
                 </button>
 
@@ -287,6 +285,7 @@ function renderProductDetails(product, { pending = false } = {}) {
                 <details class="product-description-panel">
                     <summary class="product-panel-label" id="productDetailsHeading">Product details</summary>
                     ${design ? `<p class="product-description">${escapeProductHtml(design.story)}</p>` : ''}
+                    ${design?.culture ? `<p class="product-description">${escapeProductHtml(design.culture)}</p><a class="product-culture-source" href="${escapeProductHtml(design.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeProductHtml(design.sourceTitle)} <span class="sr-only">(opens in a new tab)</span></a>` : ''}
                     <div class="product-specs">
                         ${specsHtml}
                     </div>
@@ -294,7 +293,6 @@ function renderProductDetails(product, { pending = false } = {}) {
 
                 <!-- Meta -->
                 <div class="product-meta">
-                    ${published ? `<div class="meta-item"><i class="fas fa-tag" aria-hidden="true"></i> SKU: ${window.LuxeBrand?.skuPrefix || 'ALK'}-${String(product.id).padStart(4, '0')}</div>` : ''}
                     <div class="meta-item"><i class="fas fa-box" aria-hidden="true"></i><a href="shipping.html">Shipping &amp; delivery details</a></div>
                     <div class="meta-item"><i class="fas fa-undo" aria-hidden="true"></i><a href="returns.html">Returns &amp; exchanges</a></div>
                     <div class="meta-item"><a href="contact.html">Need help choosing your size? Talk to us ${window.LuxeIcons.svg('arrowUpRight')}</a></div>
@@ -486,6 +484,7 @@ window.addToCartHandler = function(id) {
     const display = document.getElementById('quantityDisplay');
     const quantity = display ? Number.parseInt(display.textContent, 10) : 1;
     const options = selectedDetailOptions();
+    if (!options.size) document.querySelector('.size-btn-product')?.focus();
     if (typeof addToCart === 'function') {
         return addToCart(id, quantity, options);
     } else if (typeof window.addToCart === 'function') {
@@ -569,16 +568,22 @@ function updateProductSeo(product) {
         "brand": {
             "@type": "Brand",
             "name": brandName
-        },
-        "offers": {
-            "@type": "Offer",
-            "url": currentUrl,
-            "priceCurrency": "USD",
-            "price": String(product.price),
-            "availability": product.inStock !== false ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-            "itemCondition": "https://schema.org/NewCondition"
         }
     };
+    const hasPrice = value => value !== null && value !== undefined && value !== ''
+        && Number.isFinite(Number(value)) && Number(value) >= 0;
+    const offerCurrency = hasPrice(product.priceNGN) ? 'NGN' : 'USD';
+    const offerPrice = offerCurrency === 'NGN' ? product.priceNGN : product.price;
+    if (hasPrice(offerPrice)) {
+        schemaData.offers = {
+            "@type": "Offer",
+            "url": currentUrl,
+            "priceCurrency": offerCurrency,
+            "price": String(Number(offerPrice)),
+            "availability": product.inStock !== false && detailStockLimit(product) > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+            "itemCondition": "https://schema.org/NewCondition"
+        };
+    }
     if (product.rating > 0 && product.reviewCount > 0) {
         schemaData.aggregateRating = {
             "@type": "AggregateRating",

@@ -1,0 +1,25 @@
+/* The continuous gallery, with the interface kept at a human scale. */
+body.page-index .atelier-world-sequence{isolation:auto}
+body.page-index .atelier-world-stage{position:fixed;inset:68px 0 0;height:calc(100svh - 68px);z-index:0}
+body.page-index .atelier-chapters{margin-top:0}
+body.page-index .atelier-chapter{min-height:calc(115svh - 68px);height:calc(115svh - 68px);padding-block:60px 110px;align-items:center}
+body.page-index .atelier-chapter-copy{width:30%;max-width:360px}
+body.page-index .atelier-chapter :is(h1,h2){font-family:var(--at-display);font-size:clamp(34px,3.6vw,48px);line-height:1.06;letter-spacing:-.02em;margin:0 0 20px}
+body.page-index .atelier-chapter-copy>p{font-size:14px;line-height:1.8;max-width:30ch;margin-bottom:22px}
+body.page-index .atelier-chapter-copy>p.atelier-chapter-tagline{font:500 14px/1.7 var(--at-sans);margin-bottom:15px}
+body.page-index .atelier-chapter .at-button{background:transparent;color:var(--at-ink);border:0;border-bottom:1px solid currentColor;border-radius:0;padding:12px 0;min-height:44px;font-size:12px}
+body.page-index .atelier-chapter .at-button:hover{background:transparent;color:var(--at-ink);transform:none}
+body.page-index .atelier-world-fallback{width:63%;right:0}
+body.page-index .atelier-story-controls{position:fixed;inset:auto 0 18px;height:auto;transform:none;padding-inline:var(--at-edge);transition:opacity .2s}
+body.page-index:has(.atelier-world-stage[data-chapter=collection]) .atelier-story-controls,body.page-index:has(.atelier-world-stage[data-chapter=closing]) .atelier-story-controls{opacity:0;pointer-events:none;visibility:hidden}
+body.page-index .atelier-collection,body.page-index .atelier-gallery-exit{position:relative;z-index:1}
+body.page-index .atelier-section-heading h2,body.page-index .atelier-gallery-exit h2{font:400 clamp(28px,3vw,38px)/1.15 var(--at-display);margin:0 0 16px;letter-spacing:-.02em}
+body.page-index .atelier-collection{padding-block:100px 80px}
+body.page-index .atelier-gallery-exit{min-height:65svh;display:flex;align-items:center;padding-block:80px}
+body.page-index .atelier-gallery-exit>div{max-width:350px}
+body.page-index .atelier-gallery-exit p{max-width:32ch;color:var(--at-muted);font-size:14px;line-height:1.8}
+body.page-index .atelier-symbol-field{opacity:.22}
+body.page-index .atelier-footer{z-index:2}
+@media(max-width:900px){body.page-index .atelier-chapter{display:block;padding-top:38px;min-height:calc(115svh - 68px)}body.page-index .atelier-chapter-copy{width:100%;max-width:360px}body.page-index .atelier-chapter :is(h1,h2){font-size:36px}body.page-index .atelier-chapter-copy>p{max-width:32ch;font-size:13px;line-height:1.7;margin-bottom:14px}body.page-index .atelier-intro h1 br{display:none}body.page-index .atelier-chapter .at-scroll{margin-top:15px}body.page-index .atelier-world-fallback{width:100%;bottom:4%;height:54%}body.page-index .atelier-story-controls nav{gap:18px}body.page-index .atelier-story-controls{bottom:12px}body.page-index .atelier-gallery-exit{min-height:52svh;padding-block:55px;align-items:start}body.page-index .atelier-collection{padding-top:60px}}
+@media(max-width:700px){body.page-index .atelier-world-stage{top:60px;height:calc(100svh - 60px)}body.page-index .atelier-chapter{height:calc(115svh - 60px);min-height:720px;padding-top:32px}body.page-index .atelier-chapter-copy{max-width:330px}body.page-index .atelier-chapter :is(h1,h2){font-size:36px}body.page-index .atelier-chapter .at-link{font-size:12px}body.page-index .atelier-story-controls a,body.page-index .atelier-story-controls button{min-height:44px;font-size:10px}body.page-index .atelier-story-controls nav{gap:14px}}
+@media(prefers-reduced-motion:reduce){body.page-index .atelier-story-controls{transition:none}}

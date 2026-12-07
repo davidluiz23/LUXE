@@ -1,0 +1,1402 @@
+[
+  {
+    "file": "artifacts/african-modern/asset-alpha-check.png",
+    "width": 1080,
+    "height": 950,
+    "bytes": 617724,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/collection-awaiting-inventory.jpg",
+    "width": 380,
+    "height": 2989,
+    "bytes": 111781,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/home-320.png",
+    "width": 320,
+    "height": 800,
+    "bytes": 184268,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/home-desktop-full.jpg",
+    "width": 1430,
+    "height": 3942,
+    "bytes": 412727,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/home-desktop.png",
+    "width": 1440,
+    "height": 1024,
+    "bytes": 656054,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/home-mobile-full.jpg",
+    "width": 380,
+    "height": 5520,
+    "bytes": 213896,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/home-mobile.png",
+    "width": 390,
+    "height": 900,
+    "bytes": 256785,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/live-home.png",
+    "width": 1440,
+    "height": 1024,
+    "bytes": 655986,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/login-final.jpg",
+    "width": 1430,
+    "height": 1838,
+    "bytes": 174982,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/contact-1440.png",
+    "width": 1430,
+    "height": 3047,
+    "bytes": 220814,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/contact-390.png",
+    "width": 380,
+    "height": 4144,
+    "bytes": 185410,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/dashboard-1440.png",
+    "width": 1430,
+    "height": 1534,
+    "bytes": 92309,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/dashboard-390.png",
+    "width": 380,
+    "height": 2067,
+    "bytes": 81952,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/login-1440.png",
+    "width": 1430,
+    "height": 1884,
+    "bytes": 206285,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/login-390.png",
+    "width": 380,
+    "height": 2267,
+    "bytes": 110569,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/product-1440.png",
+    "width": 1430,
+    "height": 2861,
+    "bytes": 208148,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/product-390.png",
+    "width": 380,
+    "height": 3893,
+    "bytes": 168915,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/search-390.png",
+    "width": 390,
+    "height": 900,
+    "bytes": 57666,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/shipping-1440.png",
+    "width": 1430,
+    "height": 1937,
+    "bytes": 214172,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/shipping-390.png",
+    "width": 380,
+    "height": 3119,
+    "bytes": 202170,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/shop-1440.png",
+    "width": 1430,
+    "height": 2220,
+    "bytes": 260052,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/pages/shop-390.png",
+    "width": 380,
+    "height": 2834,
+    "bytes": 138745,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-1005x585.png",
+    "width": 1005,
+    "height": 585,
+    "bytes": 245511,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-1366x650.png",
+    "width": 1366,
+    "height": 650,
+    "bytes": 299847,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-1440x900.png",
+    "width": 1440,
+    "height": 900,
+    "bytes": 547410,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-320x568.png",
+    "width": 320,
+    "height": 568,
+    "bytes": 119051,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-390x667.png",
+    "width": 390,
+    "height": 667,
+    "bytes": 175519,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-667x375.png",
+    "width": 667,
+    "height": 375,
+    "bytes": 116631,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/refinement/home-844x390.png",
+    "width": 844,
+    "height": 390,
+    "bytes": 111857,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/shop-final.jpg",
+    "width": 1430,
+    "height": 2172,
+    "bytes": 166427,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/wordmark-380.png",
+    "width": 380,
+    "height": 900,
+    "bytes": 241021,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/wordmark-admin-320.png",
+    "width": 320,
+    "height": 800,
+    "bytes": 32925,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/african-modern/wordmark-index-320.png",
+    "width": 320,
+    "height": 800,
+    "bytes": 168100,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/cleanup-restored/home-320.png",
+    "width": 320,
+    "height": 568,
+    "bytes": 122997,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/cleanup-restored/home-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 251040,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/cleanup-restored/home-540.png",
+    "width": 540,
+    "height": 584,
+    "bytes": 160595,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/before-men.jpg",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 84233,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/before-mobile.jpg",
+    "width": 390,
+    "height": 1000,
+    "bytes": 28517,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/before-product.jpg",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 67021,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/empty-product.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 40676,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/final-product-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86826,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/final-product-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 38476,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/final-shop-mobile.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 32998,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/images-file-after-fix.jpg",
+    "width": 1280,
+    "height": 900,
+    "bytes": 68409,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/images-file-before-fix.jpg",
+    "width": 1280,
+    "height": 900,
+    "bytes": 54169,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/images-http-before-fix.jpg",
+    "width": 1280,
+    "height": 900,
+    "bytes": 65826,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/live-shop-mobile.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 34439,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/men.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 75243,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/mobile-product.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 35468,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/product.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 86581,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/raterapp-browse-desktop.jpg",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 95636,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/raterapp-desktop.jpg",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 92283,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/commerce-repair/raterapp-mobile.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 51862,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/about-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 566242,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/about-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 136293,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/checkout-webkit-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 27280,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/index-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 472500,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/index-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 250949,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/index-webkit-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 295622,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/login-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 527483,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/login-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 45450,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/login-webkit-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 36920,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/product-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 345888,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/product-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 115154,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/product-webkit-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 121801,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/shop-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 331861,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/shop-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 81704,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/after/shop-webkit-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 79134,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/about-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 567076,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/about-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 99876,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/index-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 471230,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/index-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 241985,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/login-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 501826,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/login-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 45214,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/product-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 345376,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/product-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 114811,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/shop-1440.png",
+    "width": 1440,
+    "height": 844,
+    "bytes": 331079,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/iphone-cleanup/before/shop-390.png",
+    "width": 390,
+    "height": 844,
+    "bytes": 78576,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/hero-1440.png",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 745451,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/hero-320.png",
+    "width": 320,
+    "height": 1000,
+    "bytes": 236336,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/hero-390.png",
+    "width": 390,
+    "height": 1000,
+    "bytes": 299416,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/hero-768.png",
+    "width": 768,
+    "height": 1000,
+    "bytes": 357405,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/hero-motion-1440.png",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 732855,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/home-1440.png",
+    "width": 1430,
+    "height": 3142,
+    "bytes": 1302403,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/home-320.png",
+    "width": 310,
+    "height": 4422,
+    "bytes": 537698,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/home-390.png",
+    "width": 380,
+    "height": 4611,
+    "bytes": 668458,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/living-canvas/home-768.png",
+    "width": 758,
+    "height": 2999,
+    "bytes": 667305,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/after/men-1005.jpg",
+    "width": 1005,
+    "height": 585,
+    "bytes": 61308,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/after/men-390.jpg",
+    "width": 390,
+    "height": 844,
+    "bytes": 55707,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/after/women-1005.jpg",
+    "width": 1005,
+    "height": 585,
+    "bytes": 54689,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/after/women-390.jpg",
+    "width": 390,
+    "height": 844,
+    "bytes": 51428,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/men.html-1440.jpg",
+    "width": 1430,
+    "height": 2971,
+    "bytes": 209189,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/men.html-390.jpg",
+    "width": 380,
+    "height": 2860,
+    "bytes": 106313,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/men.html-empty.jpg",
+    "width": 995,
+    "height": 2186,
+    "bytes": 166859,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/women.html-1440.jpg",
+    "width": 1430,
+    "height": 2971,
+    "bytes": 171668,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/women.html-390.jpg",
+    "width": 380,
+    "height": 2806,
+    "bytes": 92474,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/men-women-audit/women.html-empty.jpg",
+    "width": 995,
+    "height": 2186,
+    "bytes": 158036,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/shirts-visible/men-final-1440.png",
+    "width": 1430,
+    "height": 1824,
+    "bytes": 513406,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/shirts-visible/men-final-390.png",
+    "width": 380,
+    "height": 2981,
+    "bytes": 319226,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/shirts-visible/product-ijele-1440.png",
+    "width": 1430,
+    "height": 2746,
+    "bytes": 574235,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/shirts-visible/product-ijele-390.png",
+    "width": 380,
+    "height": 4079,
+    "bytes": 252411,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/checkout-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 57549,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/checkout-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 26630,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/checkout-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 29077,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/contact-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 62435,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/contact-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 27369,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/contact-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 31332,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/dashboard-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 53969,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/dashboard-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 21752,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/dashboard-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 24619,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/faq-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 68482,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/faq-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 31276,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/faq-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 35597,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/final-dashboard.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60815,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/final-home-collection.jpg",
+    "width": 1005,
+    "height": 585,
+    "bytes": 70588,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/final-index.jpg",
+    "width": 1005,
+    "height": 585,
+    "bytes": 75395,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/final-login.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 38620,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/final-search.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 27407,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/login-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 108648,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/login-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 30814,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/login-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 33999,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/product-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 67530,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/product-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 25087,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/product-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 28967,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/shop-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 81519,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/shop-320.jpg",
+    "width": 320,
+    "height": 900,
+    "bytes": 33702,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/after/shop-390.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 37058,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/checkout-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 59294,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/contact-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 55274,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/contact-mobile.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 34370,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/dashboard-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 53921,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/login-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 106818,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/login-mobile.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 34494,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/before/shop-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 76467,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/checkout-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 56740,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/contact-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 60770,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/contact-mobile.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 34646,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/dashboard-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 53781,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/login-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 68349,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/login-mobile.jpg",
+    "width": 390,
+    "height": 900,
+    "bytes": 34263,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/reference/shop-desktop.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 64511,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/refinement/about-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 133480,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/refinement/index-1005.jpg",
+    "width": 1005,
+    "height": 585,
+    "bytes": 74747,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/refinement/index-320.jpg",
+    "width": 320,
+    "height": 740,
+    "bytes": 45790,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/refinement/index-390.jpg",
+    "width": 390,
+    "height": 844,
+    "bytes": 59198,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/refinement/shirt-frame.jpg",
+    "width": 459,
+    "height": 531,
+    "bytes": 39247,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "artifacts/ui-normalization/refinement/shop-1440.jpg",
+    "width": 1440,
+    "height": 900,
+    "bytes": 85055,
+    "observation": "Prior rendered UI or verification capture; not an original product source."
+  },
+  {
+    "file": "Frontend/assets/african-modern/pose-01-1024.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 251690,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "Frontend/assets/african-modern/pose-01-640.webp",
+    "width": 640,
+    "height": 960,
+    "bytes": 117214,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "Frontend/assets/african-modern/pose-02-1024.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 314962,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "Frontend/assets/african-modern/pose-02-640.webp",
+    "width": 640,
+    "height": 960,
+    "bytes": 147574,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "Frontend/assets/african-modern/pose-03-1024.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 283466,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "Frontend/assets/african-modern/pose-03-640.webp",
+    "width": 640,
+    "height": 960,
+    "bytes": 128256,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "Frontend/assets/african-modern/red-portrait.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 137260,
+    "observation": "Red contour portrait artwork; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/brand/alkebulan-mark.svg",
+    "width": 72,
+    "height": 72,
+    "bytes": 457,
+    "observation": "Brand or interface vector; not a source product photograph."
+  },
+  {
+    "file": "Frontend/assets/brand/clay-maze.svg",
+    "width": 680,
+    "height": 900,
+    "bytes": 909,
+    "observation": "Brand or interface vector; not a source product photograph."
+  },
+  {
+    "file": "Frontend/assets/brand/expression-study.svg",
+    "width": 740,
+    "height": 920,
+    "bytes": 1985,
+    "observation": "Brand or interface vector; not a source product photograph."
+  },
+  {
+    "file": "Frontend/assets/brand/heritage-lines.svg",
+    "width": 400,
+    "height": 400,
+    "bytes": 602,
+    "observation": "Brand or interface vector; not a source product photograph."
+  },
+  {
+    "file": "Frontend/assets/brand/product-placeholder.svg",
+    "width": 640,
+    "height": 800,
+    "bytes": 1021,
+    "observation": "Brand or interface vector; not a source product photograph."
+  },
+  {
+    "file": "Frontend/assets/culture/contour-flow-mobile.webp",
+    "width": 768,
+    "height": 1536,
+    "bytes": 69768,
+    "observation": "Orange/cream flowing-line artwork; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/contour-flow.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 86994,
+    "observation": "Orange/cream flowing-line artwork; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/living-pigment-mobile.webp",
+    "width": 768,
+    "height": 512,
+    "bytes": 92818,
+    "observation": "Ochre/red/black painterly abstraction; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/living-pigment.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 383580,
+    "observation": "Ochre/red/black painterly abstraction; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/print-rhythm-mobile.webp",
+    "width": 768,
+    "height": 512,
+    "bytes": 47224,
+    "observation": "Geometric reference artwork; no verified cultural attribution; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/print-rhythm.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 162262,
+    "observation": "Geometric reference artwork; no verified cultural attribution; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/woven-current-mobile.webp",
+    "width": 768,
+    "height": 512,
+    "bytes": 133254,
+    "observation": "Blue/rust curved woven-looking abstract artwork; excluded."
+  },
+  {
+    "file": "Frontend/assets/culture/woven-current.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 575812,
+    "observation": "Blue/rust curved woven-looking abstract artwork; excluded."
+  },
+  {
+    "file": "Frontend/assets/heritage/clay-grain-normal.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 650793,
+    "observation": "Normal-map texture; no garment."
+  },
+  {
+    "file": "Frontend/assets/heritage/gallery-desktop.webp",
+    "width": 1430,
+    "height": 900,
+    "bytes": 49344,
+    "observation": "Existing terracotta-coloured sculptural study or gallery render; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/heritage/gallery-mobile.webp",
+    "width": 380,
+    "height": 844,
+    "bytes": 23080,
+    "observation": "Existing terracotta-coloured sculptural study or gallery render; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/heritage/gallery-tablet.webp",
+    "width": 758,
+    "height": 1024,
+    "bytes": 38244,
+    "observation": "Existing terracotta-coloured sculptural study or gallery render; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/heritage/terracotta-study.png",
+    "width": 800,
+    "height": 960,
+    "bytes": 447825,
+    "observation": "Existing terracotta-coloured sculptural study or gallery render; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/heritage/terracotta-study.webp",
+    "width": 800,
+    "height": 960,
+    "bytes": 63186,
+    "observation": "Existing terracotta-coloured sculptural study or gallery render; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/icons/arrow-left-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 204,
+    "observation": "Interface icon: arrow-left-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/arrow-right-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 203,
+    "observation": "Interface icon: arrow-right-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/arrow-right-up-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 223,
+    "observation": "Interface icon: arrow-right-up-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/arrow-up-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 204,
+    "observation": "Interface icon: arrow-up-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/bag-4-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 949,
+    "observation": "Interface icon: bag-4-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/bell-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 648,
+    "observation": "Interface icon: bell-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/close-circle-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 262,
+    "observation": "Interface icon: close-circle-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/magnifer-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 239,
+    "observation": "Interface icon: magnifer-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/icons/user-rounded-linear.svg",
+    "width": 24,
+    "height": 24,
+    "bytes": 221,
+    "observation": "Interface icon: user-rounded-linear.svg; no garment."
+  },
+  {
+    "file": "Frontend/assets/products/dun-dun.jpg",
+    "width": 1280,
+    "height": 854,
+    "bytes": 58756,
+    "observation": "Original Dùn Dùn: black crewneck, yellow lettering, cream/gold drummers; confirm Yoruba title and instruments."
+  },
+  {
+    "file": "Frontend/assets/products/durbar.jpg",
+    "width": 1280,
+    "height": 854,
+    "bytes": 65521,
+    "observation": "Original Durbar: black crewneck, gold text, white-clad mounted rider; confirm procession/artwork provenance."
+  },
+  {
+    "file": "Frontend/assets/products/ijele.jpg",
+    "width": 1280,
+    "height": 854,
+    "bytes": 74007,
+    "observation": "Original Ijele: black crewneck, peach lettering, masquerade-like portrait; fibre and precise cultural subject require verification."
+  },
+  {
+    "file": "Frontend/assets/references/abstract-faces.jpg",
+    "width": 736,
+    "height": 1308,
+    "bytes": 92800,
+    "observation": "Abstract face-like graphic forms; no verified attribution; excluded."
+  },
+  {
+    "file": "Frontend/assets/references/geometry-charcoal.jpg",
+    "width": 736,
+    "height": 1308,
+    "bytes": 112565,
+    "observation": "Geometric reference artwork; no verified cultural attribution; excluded."
+  },
+  {
+    "file": "Frontend/assets/references/geometry-cream.jpg",
+    "width": 503,
+    "height": 609,
+    "bytes": 51143,
+    "observation": "Geometric reference artwork; no verified cultural attribution; excluded."
+  },
+  {
+    "file": "Frontend/assets/references/geometry-red.jpg",
+    "width": 650,
+    "height": 650,
+    "bytes": 88009,
+    "observation": "Geometric reference artwork; no verified cultural attribution; excluded."
+  },
+  {
+    "file": "Frontend/assets/references/orange-liquid.jpg",
+    "width": 736,
+    "height": 981,
+    "bytes": 70778,
+    "observation": "Orange/cream flowing-line artwork; no garment; excluded."
+  },
+  {
+    "file": "Frontend/assets/references/poster-iniobong.jpg",
+    "width": 736,
+    "height": 736,
+    "bytes": 187368,
+    "observation": "Reference poster with seated portrait and angular linework; excluded."
+  },
+  {
+    "file": "output/imagegen/african-modern-production/pose-01.png",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 2114701,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "output/imagegen/african-modern-production/pose-02.png",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 2289029,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "output/imagegen/african-modern-production/pose-03.png",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 2191705,
+    "observation": "Existing generated campaign models wearing graphic tees; excluded from fresh product previews."
+  },
+  {
+    "file": "output/imagegen/african-modern-production/red-portrait.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 527072,
+    "observation": "Red contour portrait artwork; no garment; excluded."
+  },
+  {
+    "file": "source-assets/culture/contour-flow-mobile.png",
+    "width": 768,
+    "height": 1536,
+    "bytes": 635377,
+    "observation": "Orange/cream flowing-line artwork; no garment; excluded."
+  },
+  {
+    "file": "source-assets/culture/contour-flow.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 987360,
+    "observation": "Orange/cream flowing-line artwork; no garment; excluded."
+  },
+  {
+    "file": "source-assets/culture/living-pigment.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2978942,
+    "observation": "Ochre/red/black painterly abstraction; excluded."
+  },
+  {
+    "file": "source-assets/culture/print-rhythm.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2373462,
+    "observation": "Geometric reference artwork; no verified cultural attribution; excluded."
+  },
+  {
+    "file": "source-assets/culture/woven-current.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3859829,
+    "observation": "Blue/rust curved woven-looking abstract artwork; excluded."
+  }
+]

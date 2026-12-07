@@ -1,0 +1,201 @@
+{
+  "date": "2026-10-16",
+  "checks": [
+    {
+      "label": "index-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "adinkra-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "kente-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "bogolan-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "indigo-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "ndebele-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "maasai-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "kuba-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "folio-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "zulu-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "street-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "#compare-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "shortlist.html-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "missing": []
+    },
+    {
+      "label": "index-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "adinkra-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "kente-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "bogolan-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "indigo-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "ndebele-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "maasai-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "kuba-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "folio-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "zulu-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "street-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "#compare-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "shortlist.html-390",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    },
+    {
+      "label": "file-preview",
+      "width": 390,
+      "scroll": 390,
+      "missing": []
+    }
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "page": "shortlist",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "page": "shortlist",
+      "width": 390,
+      "violations": []
+    }
+  ],
+  "assetHashes": [
+    {
+      "id": "ijele",
+      "bytes": 74007,
+      "sha256": "30fa0fd3eb0443fc23d53beb58362bb164ec26ad7520d22d8e8ac970c2f7c695",
+      "identical": true
+    },
+    {
+      "id": "durbar",
+      "bytes": 65521,
+      "sha256": "e4031e2196584d591490f331db7ae1c55224fa71d03327ee9754997a8ee4d976",
+      "identical": true
+    },
+    {
+      "id": "dun-dun",
+      "bytes": 58756,
+      "sha256": "3d8b3a1c5da34be8129772341561e54fdc5e9b1d4e9b66139d02bb1a413c8d8d",
+      "identical": true
+    }
+  ],
+  "export": "Disk save, clipboard, exact-ten gate, notes, lens and pairing persistence passed. QA data kept in review/export-test.json; no owner selection created."
+}

@@ -1,5 +1,27 @@
 /* About Page Styling - ALKEBULAN */
 
+/* Keep the restored story banner readable in the current navy palette. */
+html.alkebulan-site body.african-modern-site.lively-site.page-about .modern-story-page {
+  background: var(--lively-paper);
+}
+html.alkebulan-site body.african-modern-site.lively-site.page-about .modern-story-image > img:first-child {
+  object-fit: contain;
+}
+html.alkebulan-site body.african-modern-site.lively-site.page-about .modern-manifesto {
+  color: var(--lively-paper);
+}
+html.alkebulan-site body.african-modern-site.lively-site.page-about .modern-manifesto :is(h2, em, p) {
+  color: inherit;
+}
+html.alkebulan-site body.african-modern-site.lively-site.page-about .modern-manifesto h2 {
+  font-size: clamp(48px, 7vw, 96px);
+  letter-spacing: -.035em;
+}
+html.alkebulan-site body.african-modern-site.lively-site.page-about .modern-art-copy h1 {
+  font-size: clamp(48px, 6.2vw, 88px);
+  letter-spacing: -.035em;
+}
+
 .about-hero {
   position: relative;
   padding: 140px 0 100px;

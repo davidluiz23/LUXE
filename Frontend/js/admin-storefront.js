@@ -96,7 +96,7 @@
         byId('saveStorefront').disabled = !allowed || !draft || editorBusy || !dirty;
         byId('reloadStorefront').disabled = !allowed || editorBusy;
         byId('addStorefrontSlide').disabled = !draft || draft.slides.length >= 12;
-        byId('storefrontDraftNote').textContent = editorBusy ? 'Please wait…' : dirty ? 'Unsaved changes · save to publish.' : 'Changes go live when you save.';
+        byId('storefrontDraftNote').textContent = editorBusy ? 'Please wait…' : dirty ? 'Unsaved library changes.' : 'The gallery homepage is managed separately.';
     }
     function markDirty() { dirty = true; updateEditorControls(); }
     function itemAt(path) { return path.split('.').reduce((item, key) => item[key], draft); }
@@ -135,7 +135,7 @@
         const access = accessVersion;
         editorBusy = true;
         updateEditorControls();
-        status('storefrontStatus', 'Loading published images…');
+        status('storefrontStatus', 'Loading saved images…');
         try {
             const { data, error } = await contentApi.load();
             if (!allowed || access !== accessVersion) return;
@@ -144,7 +144,7 @@
             revision = data.revision;
             dirty = false;
             renderEditor();
-            status('storefrontStatus', `Published images loaded · version ${revision}. Removing a slide removes it from the slideshow; its uploaded file stays available for reuse.`);
+            status('storefrontStatus', `Saved images loaded · version ${revision}. Removing a slide leaves its uploaded file available for reuse.`);
         } catch (error) { if (allowed && access === accessVersion) status('storefrontStatus', `Could not load images. ${error.message}`, true); }
         finally { editorBusy = false; updateEditorControls(); }
     }
@@ -192,7 +192,7 @@
             if (result.error || !contentApi.safeImage(result.url)) throw new Error(result.error?.message || 'The upload did not return an image URL.');
             itemAt(path).image = result.url;
             markDirty(); renderEditor();
-            status('storefrontStatus', 'Image uploaded. Save images to publish it to the storefront.');
+            status('storefrontStatus', 'Image uploaded. Save the library to keep this change.');
         } catch (error) { if (allowed && access === accessVersion) status('storefrontStatus', `Upload failed. ${error.message}`, true); }
         finally { input.value = ''; editorBusy = false; updateEditorControls(); }
     });
@@ -217,16 +217,22 @@
             if (error) throw Object.assign(new Error(error.message), { code: error.code });
             revision = data.revision;
             dirty = false;
-            status('storefrontStatus', 'Images saved. The homepage and collection pages will use them on their next load.');
+            status('storefrontStatus', 'Image library saved. The current gallery homepage and collection layouts are unchanged.');
         } catch (error) {
             if (allowed && access === accessVersion) status('storefrontStatus', error.code === 'REQUEST_TIMEOUT'
-                ? 'The save could not be confirmed. Your draft is still here. Reload published images before trying again.'
+                ? 'The save could not be confirmed. Your draft is still here. Reload saved images before trying again.'
                 : error.message.includes('CONTENT_CONFLICT')
-                ? 'Another administrator saved newer images. Your draft is still here. Copy any changes you need, then use Reload published images before saving again.'
+                ? 'Another administrator saved newer images. Your draft is still here. Copy any changes you need, then use Reload saved images before saving again.'
                 : `Images were not saved. Your changes are still here. ${error.message}`, true);
         } finally { editorBusy = false; updateEditorControls(); }
     });
-    byId('reloadStorefront').addEventListener('click', loadEditor);
+    byId('reloadStorefront').addEventListener('click', () => {
+        if (dirty && !window.confirm('Discard your unsaved image changes and reload the saved library?')) return;
+        loadEditor();
+    });
+    document.querySelectorAll('[data-admin-panel-link]').forEach(button => button.addEventListener('click', () => {
+        document.querySelector(`.admin-nav-btn[data-panel="${button.dataset.adminPanelLink}"]`)?.click();
+    }));
     byId('refreshAudience').addEventListener('click', loadMetrics);
     document.querySelectorAll('[data-audience-days]').forEach(button => button.addEventListener('click', () => {
         days = Number(button.dataset.audienceDays);

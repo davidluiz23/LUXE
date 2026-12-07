@@ -33,6 +33,7 @@ test('slow admin reads recover and an uncertain save preserves its draft without
     assert.equal(await page.evaluate(() => window.__requests.filter(row => row.rpc === 'admin_save_storefront_content_v1').length), 1);
     // The server may finish a write even when the response was lost.
     await page.evaluate(() => { window.__holdRpc = null; window.__releaseRpc(); });
+    page.once('dialog', dialog => dialog.accept());
     await page.click('#reloadStorefront');
     await page.waitForFunction(() => document.querySelector('#storefrontStatus').textContent.includes('version 2'));
     assert.equal(await page.inputValue('#content-slides-0-title'), 'A new opening');

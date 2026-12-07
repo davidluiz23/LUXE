@@ -84,9 +84,9 @@ test('homepage product photos remain visible after inventory resolves with norma
     const images = page.locator('.modern-piece-grid .modern-piece-image img');
     assert.equal(await images.count(), 3);
     for (const image of await images.all()) await assertPhoto(image, 'homepage collection');
-    await page.locator('#cultureStage').scrollIntoViewIfNeeded();
+    await page.locator('.lively-story').scrollIntoViewIfNeeded();
     await page.waitForTimeout(1100);
-    await assertPhoto(page.locator('#cultureShirt'), 'homepage artwork');
+    await assertPhoto(page.locator('.lively-story-art > img'), 'homepage artwork');
     assert.deepEqual(errors, []);
   } finally { await context.close(); }
 });

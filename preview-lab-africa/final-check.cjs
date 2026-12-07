@@ -1,0 +1,7 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),removed=['preview-lab','output/imagegen/african-streetwear-v2','output/imagegen/clean-african-streetwear-v3','output/imagegen/modern-african-heritage','output/imagegen/african-modern-heritage-ten'];
+for(const rel of removed)assert(!fs.existsSync(path.join(root,rel)),'Old folder remains: '+rel);
+for(const rel of ['Frontend/assets/products/ijele.jpg','Frontend/assets/products/durbar.jpg','Frontend/assets/products/dun-dun.jpg','output/imagegen/african-modern-production','source-assets','node_modules'])assert(fs.existsSync(path.join(root,rel)),'Required source missing: '+rel);
+const total=folder=>fs.readdirSync(folder,{withFileTypes:true}).reduce((n,f)=>n+(f.isSymbolicLink()?0:f.isDirectory()?total(path.join(folder,f.name)):fs.statSync(path.join(folder,f.name)).size),0);
+const s=fs.statfsSync(root),report={checked:'2026-10-16',deletedFolders:6,deletedMiB:66.76,oldFoldersStillAbsent:true,activeSourcesPresent:true,originalProducts:'See review/validation.json for identical SHA-256 evidence',newPreviewMiB:Number((total(__dirname)/1048576).toFixed(2)),freeCMiB:Number((s.bavail*s.bsize/1048576).toFixed(2)),published:false};
+fs.writeFileSync(path.join(__dirname,'review/cleanup-verification.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));

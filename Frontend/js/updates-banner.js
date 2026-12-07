@@ -20,23 +20,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         const banner = document.createElement('div');
         banner.id = 'luxeUpdateBanner';
-        banner.style.cssText = `
-            position: relative;
-            background: #111111;
-            color: #fff;
-            text-align: center;
-            padding: 10px 44px 10px 16px;
-            font-family: 'Poppins', sans-serif;
-            font-size: 0.85rem;
-            z-index: 1100;
-        `;
+        banner.className = 'atelier-announcement';
+        banner.setAttribute('role', 'region');
+        banner.setAttribute('aria-label', 'Store announcement');
         banner.innerHTML = `
-            <strong style="color:#D4AF37;">${escapeHtmlBanner(update.title)}</strong>
-            <span style="margin-left:8px;">${escapeHtmlBanner(update.message)}</span>
-            <button type="button" aria-label="Dismiss" id="luxeUpdateBannerClose" style="
-                position:absolute; right:10px; top:50%; transform:translateY(-50%);
-                background:none; border:none; color:#fff; opacity:0.7; cursor:pointer; font-size:1rem;
-            ">&times;</button>
+            <p><strong>${escapeHtmlBanner(update.title)}</strong> <span>${escapeHtmlBanner(update.message)}</span></p>
+            <button type="button" aria-label="Dismiss announcement" id="luxeUpdateBannerClose">Close</button>
         `;
         document.body.prepend(banner);
 

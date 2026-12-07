@@ -15,5 +15,13 @@ http.createServer((request, response) => {
         const body = fs.readFileSync(file);
         response.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
         response.end(body);
-    } catch (_) { response.writeHead(404).end('Not found'); }
+    } catch (_) {
+        // Missing pages use the designed recovery route. Missing assets retain
+        // a real 404, so a broken script never receives HTML with a 200 status.
+        const pathname = new URL(request.url, 'http://localhost').pathname;
+        const fallback = path.join(root, '404.html');
+        if ((!path.extname(pathname) || pathname.endsWith('.html')) && fs.existsSync(fallback)) {
+            response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' }).end(fs.readFileSync(fallback));
+        } else response.writeHead(404).end('Not found');
+    }
 }).listen(port, '127.0.0.1', () => console.log(`ALKEBULAN preview: http://127.0.0.1:${port}`));

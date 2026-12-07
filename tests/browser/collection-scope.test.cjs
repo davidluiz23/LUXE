@@ -24,7 +24,8 @@ test('unpublished designs stay visible without inventing inventory or availabili
       assert.equal(await page.locator('.modern-catalog').isVisible(),true);
       assert.equal(await page.locator('#intendedPreview,.modern-shop-piece[data-id]').count(),0);
       assert.equal(await page.locator('.modern-catalog [data-add-piece],.modern-catalog [data-save-piece]').count(),0);
-      assert.equal(await page.locator('.modern-preview-piece .modern-piece-action:disabled').count(),3);
+      assert.equal(await page.locator('.modern-preview-piece .modern-piece-action:disabled').count(),0);
+      assert.equal(await page.locator('.modern-preview-piece a.modern-piece-action[href^="product.html?piece="]').count(),3);
       assert.equal(await page.locator('.modern-preview-piece .modern-piece-price').first().innerText(),'Not released');
       assert.equal(await page.evaluate(()=>window.getProducts().length),0);
       assert.equal(await page.locator('#catalogStatusBanner').count(),0);

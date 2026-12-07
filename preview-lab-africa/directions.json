@@ -1,0 +1,586 @@
+[
+  {
+    "id": "adinkra",
+    "number": 1,
+    "name": "Meaning, made visible",
+    "tradition": "Adinkra",
+    "people": "Akan peoples",
+    "country": "Ghana · Côte d’Ivoire",
+    "region": "West Africa",
+    "family": "ink",
+    "kind": "heritage",
+    "product": "ijele",
+    "productImage": "assets/ijele.jpg",
+    "headline": "Meaning,\nmade visible.",
+    "concept": "A quiet imprint. A lasting impression.",
+    "mood": [
+      "Precise",
+      "Meaning-led",
+      "Spare"
+    ],
+    "palette": {
+      "base": "#f7f7f2",
+      "surface": "#e9e7dd",
+      "text": "#242a25",
+      "accent": "#69543b",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Serif",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 400,
+      "case": "sentence"
+    },
+    "material": "Stamp and space: a small original crossing-line study in an otherwise open field. No named Adinkra symbol is reproduced.",
+    "lighting": "Neutral gallery daylight.",
+    "motion": {
+      "name": "stamp",
+      "duration": 480,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the stamp study",
+    "copyTone": "precise, meaning-led, spare",
+    "placard": "A quiet imprint. A lasting impression.",
+    "why": "The black garment and peach title gain clarity against a restrained paper-and-ink field.",
+    "culture": "Adinkra is a meaning-bearing stamped-cloth tradition. This room interprets stamping and visual hierarchy only.",
+    "verify": "TODO: choose and verify any future symbol, its meaning, appropriate use and attribution with an Akan adviser. Religious and royal symbols remain excluded.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://www.britishmuseum.org/collection/object/E_Af1935-1005-2"
+      }
+    ],
+    "cssTheme": "[data-direction=\"adinkra\"]{--bg:#f7f7f2;--surface:#e9e7dd;--ink:#242a25;--accent:#69543b;--display:Serif;--duration:480ms;}"
+  },
+  {
+    "id": "kente",
+    "number": 2,
+    "name": "The woven edit",
+    "tradition": "Kente",
+    "people": "Asante and Ewe peoples",
+    "country": "Ghana",
+    "region": "West Africa",
+    "family": "rhythm",
+    "kind": "heritage",
+    "product": "dun-dun",
+    "productImage": "assets/dun-dun.jpg",
+    "headline": "THE\nWOVEN\nEDIT.",
+    "concept": "Proportion is the pattern.",
+    "mood": [
+      "Measured",
+      "Constructed",
+      "Chromatic"
+    ],
+    "palette": {
+      "base": "#182d26",
+      "surface": "#e4c974",
+      "text": "#f3eed8",
+      "accent": "#e3bc48",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Sans",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 600,
+      "case": "uppercase"
+    },
+    "material": "Three separate gold, red and green planes take their proportions from strip construction. No literal or named kente pattern.",
+    "lighting": "Deep, even studio light.",
+    "motion": {
+      "name": "bands",
+      "duration": 620,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the bands study",
+    "copyTone": "measured, constructed, chromatic",
+    "placard": "Proportion is the pattern.",
+    "why": "Yellow lettering connects to the gold plane; the dark green field gives the Nigerian drummers a clean frame.",
+    "culture": "Asante and Ewe weaving histories are distinct. Strip construction guides this room’s spacing; it does not reproduce ceremonial cloth.",
+    "verify": "Confirm the final Asante or Ewe focus, colour choices and maker attribution. Do not reproduce reserved or royal designs.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://www.metmuseum.org/art/collection/search/320679"
+      }
+    ],
+    "cssTheme": "[data-direction=\"kente\"]{--bg:#182d26;--surface:#e4c974;--ink:#f3eed8;--accent:#e3bc48;--display:Sans;--duration:620ms;}"
+  },
+  {
+    "id": "bogolan",
+    "number": 3,
+    "name": "Earthwork",
+    "tradition": "Bògòlanfini / mud cloth",
+    "people": "Bamana people",
+    "country": "Mali",
+    "region": "West Africa",
+    "family": "earth",
+    "kind": "heritage",
+    "product": "ijele",
+    "productImage": "assets/ijele.jpg",
+    "headline": "Earthwork.",
+    "concept": "The hand leaves its own rhythm.",
+    "mood": [
+      "Tactile",
+      "Unhurried",
+      "Grounded"
+    ],
+    "palette": {
+      "base": "#dfc6a7",
+      "surface": "#f0e3d1",
+      "text": "#453225",
+      "accent": "#815538",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Serif",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 400,
+      "case": "sentence"
+    },
+    "material": "A few uneven cream and earth bars, confined to the material swatch. Original abstract marks, with no attributed traditional meaning.",
+    "lighting": "Warm, diffuse side light.",
+    "motion": {
+      "name": "earth",
+      "duration": 680,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the earth study",
+    "copyTone": "tactile, unhurried, grounded",
+    "placard": "The hand leaves its own rhythm.",
+    "why": "Peach lettering and straw-toned details sit naturally beside the warm earth palette.",
+    "culture": "Bamana bògòlanfini is associated with mud-dyed cloth. The relation between dyed ground and negative space informs this study.",
+    "verify": "Have a Bamana practitioner review the abstraction, terminology and credit. Never present the digital sample as authentic cloth.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://festival.si.edu/blog/2011/painting-malian-textiles-on-the-fourth-of-july"
+      }
+    ],
+    "cssTheme": "[data-direction=\"bogolan\"]{--bg:#dfc6a7;--surface:#f0e3d1;--ink:#453225;--accent:#815538;--display:Serif;--duration:680ms;}"
+  },
+  {
+    "id": "indigo",
+    "number": 4,
+    "name": "In depth",
+    "tradition": "Sahel indigo",
+    "people": "Tuareg communities; Mali focus",
+    "country": "Mali · Sahel",
+    "region": "West Africa",
+    "family": "night",
+    "kind": "heritage",
+    "product": "durbar",
+    "productImage": "assets/durbar.jpg",
+    "headline": "IN\nDEPTH.",
+    "concept": "Indigo space. A silver pause.",
+    "mood": [
+      "Immersive",
+      "Fluid",
+      "Cool"
+    ],
+    "palette": {
+      "base": "#243b9d",
+      "surface": "#c6d3e0",
+      "text": "#f5f5ef",
+      "accent": "#b7d5e1",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Condensed",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 600,
+      "case": "uppercase"
+    },
+    "material": "A deep blue plane and one silver-coloured line. No amulet, cross or jewellery silhouette.",
+    "lighting": "Cool surrounding light; original image colour retained.",
+    "motion": {
+      "name": "light",
+      "duration": 1000,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the light study",
+    "copyTone": "immersive, fluid, cool",
+    "placard": "Indigo space. A silver pause.",
+    "why": "The white rider and warm gold graphic are clear against the saturated blue surround.",
+    "culture": "The indigo lens centres Tuareg communities in Mali. Silver is a material reference; this does not stand for every Sahel culture.",
+    "verify": "Verify the specific Malian textile reference and terminology with a practitioner. Keep symbolic jewellery out of decorative UI.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://africa.si.edu/collection/object/nmafa_2010-10-161.1"
+      }
+    ],
+    "cssTheme": "[data-direction=\"indigo\"]{--bg:#243b9d;--surface:#c6d3e0;--ink:#f5f5ef;--accent:#b7d5e1;--display:Condensed;--duration:1000ms;}"
+  },
+  {
+    "id": "ndebele",
+    "number": 5,
+    "name": "A clear position",
+    "tradition": "Ndebele geometry",
+    "people": "Southern Ndebele people",
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "family": "graphic",
+    "kind": "heritage",
+    "product": "dun-dun",
+    "productImage": "assets/dun-dun.jpg",
+    "headline": "A CLEAR\nPOSITION.",
+    "concept": "Precision, with personality.",
+    "mood": [
+      "Architectural",
+      "Crisp",
+      "Decisive"
+    ],
+    "palette": {
+      "base": "#f2f5ef",
+      "surface": "#d9e6df",
+      "text": "#152e2b",
+      "accent": "#277568",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Sans",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 600,
+      "case": "uppercase"
+    },
+    "material": "Original offset rectangles and crisp painted-plane outlines; only a small sample, not an entire patterned page.",
+    "lighting": "Clear daylight, minimal depth.",
+    "motion": {
+      "name": "align",
+      "duration": 350,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the align study",
+    "copyTone": "architectural, crisp, decisive",
+    "placard": "Precision, with personality.",
+    "why": "The black tee and yellow title hold their own against cool pale space and strong geometry.",
+    "culture": "Southern Ndebele painted homesteads and beadwork inform the relationship between outline and plane. The geometry here is original.",
+    "verify": "Ask a practising Southern Ndebele artist to review and collaborate. Do not copy a mural or ceremonial garment design without permission.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://www.metmuseum.org/es/perspectives/beadwork-in-arts-of-africa-and-beyond"
+      }
+    ],
+    "cssTheme": "[data-direction=\"ndebele\"]{--bg:#f2f5ef;--surface:#d9e6df;--ink:#152e2b;--accent:#277568;--display:Sans;--duration:350ms;}"
+  },
+  {
+    "id": "maasai",
+    "number": 6,
+    "name": "Red, in sequence",
+    "tradition": "Maasai colour and beadwork",
+    "people": "Maasai communities",
+    "country": "Kenya · Tanzania",
+    "region": "East Africa",
+    "family": "colour",
+    "kind": "heritage",
+    "product": "ijele",
+    "productImage": "assets/ijele.jpg",
+    "headline": "RED,\nIN SEQUENCE.",
+    "concept": "One field. An unmistakable presence.",
+    "mood": [
+      "Direct",
+      "Rhythmic",
+      "Assured"
+    ],
+    "palette": {
+      "base": "#a82926",
+      "surface": "#e8c3a5",
+      "text": "#fff1e7",
+      "accent": "#eed5af",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Sans",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 600,
+      "case": "uppercase"
+    },
+    "material": "Small bead-like units, separately spaced, on a red field. No ceremonial collar or encoded arrangement.",
+    "lighting": "Warm, saturated surroundings.",
+    "motion": {
+      "name": "beads",
+      "duration": 420,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the beads study",
+    "copyTone": "direct, rhythmic, assured",
+    "placard": "One field. An unmistakable presence.",
+    "why": "Muted red echoes the photograph’s small red details while pale peach relates to the lettering.",
+    "culture": "Maasai beadwork is a living practice in Kenya and Tanzania. The red-led palette is a design choice, not a universal colour translation.",
+    "verify": "Identify a community and maker before assigning meaning to colours or bead arrangements; agree credit and collaboration.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://festival.si.edu/2014/kenya/pastoral/beads-and-jewelry/smithsonian"
+      }
+    ],
+    "cssTheme": "[data-direction=\"maasai\"]{--bg:#a82926;--surface:#e8c3a5;--ink:#fff1e7;--accent:#eed5af;--display:Sans;--duration:420ms;}"
+  },
+  {
+    "id": "kuba",
+    "number": 7,
+    "name": "An unexpected order",
+    "tradition": "Kuba cloth",
+    "people": "Kuba peoples",
+    "country": "DR Congo",
+    "region": "Central Africa",
+    "family": "earth",
+    "kind": "heritage",
+    "product": "durbar",
+    "productImage": "assets/durbar.jpg",
+    "headline": "An unexpected\norder.",
+    "concept": "One shift changes the composition.",
+    "mood": [
+      "Inventive",
+      "Material",
+      "Off-grid"
+    ],
+    "palette": {
+      "base": "#39362e",
+      "surface": "#d9c396",
+      "text": "#f3e3bc",
+      "accent": "#bf9d62",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Serif",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 400,
+      "case": "sentence"
+    },
+    "material": "Offset raffia-coloured planes and a small original patchwork specimen. No copy of a named Kuba design.",
+    "lighting": "Warm grazing light at the frame edge.",
+    "motion": {
+      "name": "patch",
+      "duration": 720,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the patch study",
+    "copyTone": "inventive, material, off-grid",
+    "placard": "One shift changes the composition.",
+    "why": "The print’s gold and cream details connect to raffia-coloured planes and an interrupted grid.",
+    "culture": "Kuba textile artists work with raffia and inventive combinations of techniques. Some named designs recognise individual makers.",
+    "verify": "Confirm the community and technique with a maker; seek appropriate permission and credit for any future textile reference.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://www.metmuseum.org/art/collection/search/317995"
+      }
+    ],
+    "cssTheme": "[data-direction=\"kuba\"]{--bg:#39362e;--surface:#d9c396;--ink:#f3e3bc;--accent:#bf9d62;--display:Serif;--duration:720ms;}"
+  },
+  {
+    "id": "folio",
+    "number": 8,
+    "name": "The space between",
+    "tradition": "Ethiopian manuscript craft",
+    "people": "Ethiopian scribes; Orthodox manuscript contexts",
+    "country": "Ethiopia",
+    "region": "East Africa",
+    "family": "ink",
+    "kind": "heritage",
+    "product": "dun-dun",
+    "productImage": "assets/dun-dun.jpg",
+    "headline": "The space\nbetween.",
+    "concept": "Read slowly. Look closely.",
+    "mood": [
+      "Scholarly",
+      "Luminous",
+      "Composed"
+    ],
+    "palette": {
+      "base": "#eee6cc",
+      "surface": "#f8f1de",
+      "text": "#444631",
+      "accent": "#8b4537",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Serif",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 400,
+      "case": "sentence"
+    },
+    "material": "Parchment colour, reading margins and a plain red rule. No scripture, pseudo-Ge’ez, crosses or religious illustration.",
+    "lighting": "Soft reading-room light.",
+    "motion": {
+      "name": "folio",
+      "duration": 850,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the folio study",
+    "copyTone": "scholarly, luminous, composed",
+    "placard": "Read slowly. Look closely.",
+    "why": "Cream figures and warm yellow lettering harmonise with the parchment-coloured setting.",
+    "culture": "Ethiopian manuscript traditions include sacred works on parchment. Only material, margins and reading pace inform this room.",
+    "verify": "A manuscript specialist should review the separation of book craft from sacred content. Cross motifs are omitted to honour the brief’s prohibition.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://journal.thewalters.org/volume/78/note/ethiopian-manuscripts/"
+      }
+    ],
+    "cssTheme": "[data-direction=\"folio\"]{--bg:#eee6cc;--surface:#f8f1de;--ink:#444631;--accent:#8b4537;--display:Serif;--duration:850ms;}"
+  },
+  {
+    "id": "zulu",
+    "number": 9,
+    "name": "Small. Significant.",
+    "tradition": "Zulu beadwork",
+    "people": "Zulu communities",
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "family": "jewel",
+    "kind": "heritage",
+    "product": "ijele",
+    "productImage": "assets/ijele.jpg",
+    "headline": "Small.\nSignificant.",
+    "concept": "Colour, considered point by point.",
+    "mood": [
+      "Intimate",
+      "Precise",
+      "Jewel-like"
+    ],
+    "palette": {
+      "base": "#302c43",
+      "surface": "#cfc8d8",
+      "text": "#f6f0e8",
+      "accent": "#d6bb70",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Serif",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 400,
+      "case": "sentence"
+    },
+    "material": "A short, unencoded row of jewel-coloured points; no triangle code or traditional message is claimed.",
+    "lighting": "Soft, low light around a plain photographic mat.",
+    "motion": {
+      "name": "points",
+      "duration": 380,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the points study",
+    "copyTone": "intimate, precise, jewel-like",
+    "placard": "Colour, considered point by point.",
+    "why": "Pale gold picks up the peach lettering while muted violet gives the intricate image quiet space.",
+    "culture": "Zulu beadwork meanings depend on place, period and makers. The small UI study encodes no cultural message.",
+    "verify": "Choose a specific context with a living beadwork maker. Never translate colours or arrangements using an assumed universal dictionary.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://doi.org/10.3167/armw.2024.120103"
+      }
+    ],
+    "cssTheme": "[data-direction=\"zulu\"]{--bg:#302c43;--surface:#cfc8d8;--ink:#f6f0e8;--accent:#d6bb70;--display:Serif;--duration:380ms;}"
+  },
+  {
+    "id": "street",
+    "number": 10,
+    "name": "Good form",
+    "tradition": "La Sape / Dakar — separate city lenses",
+    "people": "Congolese sapeurs, or Dakar creatives",
+    "country": "Congo · Senegal",
+    "region": "Central / West Africa",
+    "family": "street",
+    "kind": "street-culture",
+    "product": "dun-dun",
+    "productImage": "assets/dun-dun.jpg",
+    "headline": "GOOD\nFORM.",
+    "concept": "Style is a personal point of view.",
+    "mood": [
+      "Tailored",
+      "Contemporary",
+      "Confident"
+    ],
+    "palette": {
+      "base": "#dbe7c9",
+      "surface": "#eef0e3",
+      "text": "#293d2e",
+      "accent": "#526847",
+      "usage": "Base owns the room. Surface is the photographic mat. Text carries reading. Accent is limited to a rule, seam or small sample. Product pixels stay unchanged."
+    },
+    "type": {
+      "display": "Condensed",
+      "text": "Manrope",
+      "tracking": "-0.035em",
+      "weight": 600,
+      "case": "uppercase"
+    },
+    "material": "Precise suiting-like planes and one angular seam. The Dakar lens stays separate from La Sape.",
+    "lighting": "Clean, open fashion-studio light.",
+    "motion": {
+      "name": "arrival",
+      "duration": 360,
+      "easing": "cubic-bezier(0.16,1,0.3,1)",
+      "properties": [
+        "transform",
+        "opacity"
+      ]
+    },
+    "signatureInteraction": "Play the arrival study",
+    "copyTone": "tailored, contemporary, confident",
+    "placard": "Style is a personal point of view.",
+    "why": "The yellow lettering complements pale green; strong proportions give the tee an editorial frame.",
+    "culture": "La Sape is associated with Congolese sartorial cultures, notably Brazzaville and Kinshasa. Dakar has distinct fashion scenes and is considered separately.",
+    "verify": "Choose one city lens for the final direction; credit living creatives. Do not label Dakar as La Sape or imply endorsement.",
+    "sources": [
+      {
+        "title": "Cultural reference",
+        "url": "https://www.fondation-zinsou.org/la-sape"
+      },
+      {
+        "title": "Dakar voices — V&A",
+        "url": "https://www.vam.ac.uk/articles/afrotopia"
+      }
+    ],
+    "cssTheme": "[data-direction=\"street\"]{--bg:#dbe7c9;--surface:#eef0e3;--ink:#293d2e;--accent:#526847;--display:Condensed;--duration:360ms;}"
+  }
+]

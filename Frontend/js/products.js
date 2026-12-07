@@ -59,8 +59,8 @@ function renderCatalogStatus() {
     let banner = document.getElementById('catalogStatusBanner');
     // Collection grids own their empty state; inventory comes from admin.
     // Avoid duplicating that state in a banner above the page.
-    if (status.state === 'empty' && document.body.classList.contains('african-modern-site') &&
-        (document.querySelector('.modern-collection, .modern-catalog') || document.body.dataset.collectionDesign)) {
+    if (status.state === 'empty' && (document.body.classList.contains('african-modern-site') || document.body.classList.contains('atelier-site')) &&
+        (document.querySelector('.modern-collection, .lively-collection, .atelier-collection, .modern-catalog') || document.body.dataset.collectionDesign)) {
         banner?.remove();
         return;
     }
@@ -74,7 +74,7 @@ function renderCatalogStatus() {
         banner = document.createElement('div');
         banner.id = 'catalogStatusBanner';
         banner.style.cssText = 'padding:10px 18px;text-align:center;background:#f4efe5;color:#2a261f;border-bottom:1px solid #d9cfbd;font:600 13px/1.5 var(--font-body),sans-serif;letter-spacing:.02em;';
-        document.body.prepend(banner);
+        (document.querySelector('.atelier-collection, .modern-catalog, .lively-collection') || document.querySelector('main') || document.body).prepend(banner);
     }
     banner.setAttribute('role', status.state === 'unavailable' ? 'alert' : 'status');
     banner.textContent = status.message;

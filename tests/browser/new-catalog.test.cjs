@@ -31,7 +31,7 @@ test('new catalog filters persist, saved pieces stay neutral, and bag actions ad
     await page.locator('[data-save-piece][data-id="1002"]').click();
     const saved = page.locator('[data-save-piece][data-id="1002"]');
     assert.equal(await saved.getAttribute('aria-pressed'), 'true');
-    assert.equal(await saved.evaluate(el => getComputedStyle(el).color), 'rgb(250, 247, 240)');
+    assert.equal(await saved.evaluate(el => getComputedStyle(el).color), 'rgb(243, 241, 232)');
     await page.locator('[data-add-piece][data-id="1002"]').click();
     await page.waitForFunction(() => document.querySelector('.cart-count').textContent === '1');
     assert.match(await page.locator('.modern-shop-piece[data-id="1001"] .modern-piece-action').getAttribute('href'), /product\.html\?id=1001$/);

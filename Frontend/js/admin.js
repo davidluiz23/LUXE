@@ -1147,7 +1147,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const originalMarkup = button.innerHTML;
     button.disabled = true;
     button.classList.add("is-loading");
-    button.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i><span>Updating...</span>';
+    button.innerHTML = '<img class="at-symbol-loader" src="assets/brand/alkebulan-mark.svg" alt="" width="22" height="22"><span>Updating...</span>';
 
     const { data, error } = await window.updateProduct(id, {
       ...product,

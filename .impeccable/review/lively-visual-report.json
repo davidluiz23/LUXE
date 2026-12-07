@@ -1,0 +1,58 @@
+[
+  {
+    "name": "desktop",
+    "state": {
+      "ready": true,
+      "selected": "dun-dun",
+      "paused": true,
+      "reduced": false,
+      "renderer": "ready"
+    },
+    "overflow": false,
+    "width": 1440,
+    "scrollWidth": 1440,
+    "renderer": "ready",
+    "canvas": [
+      {
+        "w": 1440,
+        "h": 960
+      }
+    ],
+    "errors": [],
+    "loadedImages": [],
+    "headerFont": "64px",
+    "headingFont": "86px",
+    "selection": "The Ijele tee.",
+    "durbarLink": "product.html?piece=durbar",
+    "reduced": "Motion reduced",
+    "notFound": "This rhythmdoesn’t exist yet."
+  },
+  {
+    "name": "mobile",
+    "state": {
+      "ready": true,
+      "selected": "dun-dun",
+      "paused": true,
+      "reduced": false,
+      "renderer": "ready"
+    },
+    "overflow": false,
+    "width": 390,
+    "scrollWidth": 390,
+    "renderer": "ready",
+    "canvas": [
+      {
+        "w": 390,
+        "h": 844
+      }
+    ],
+    "errors": [],
+    "loadedImages": [],
+    "headerFont": "34px",
+    "headingFont": "55px",
+    "selection": "The Ijele tee.",
+    "durbarLink": "product.html?piece=durbar",
+    "reduced": "Motion reduced",
+    "notFound": "This rhythmdoesn’t exist yet."
+  }
+]
